@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T08:25:20+09:00",
+  "updated_at": "2026-12-14T08:44:26+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -11,9 +11,9 @@
   "parking_qty": 0,
   "totals": {
     "cost_krw": 6566426.0,
-    "value_krw": 6550940.0,
-    "pnl_krw": -15486.0,
-    "return_pct": -0.24,
+    "value_krw": 6547659.0,
+    "pnl_krw": -18767.0,
+    "return_pct": -0.29,
     "realized_pnl_krw": 0.0,
     "filled_count": 5.0,
     "symbols": 8.0
@@ -125,7 +125,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T08:12:44+09:00"
+      "last_run_at": "2026-12-14T08:44:23+09:00"
     },
     "161510": {
       "symbol": "161510",
@@ -274,9 +274,16 @@
           "step": 1,
           "price": 21720,
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-14T08:44:23+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 21720,
+          "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-14T08:12:44+09:00"
+      "last_run_at": "2026-12-14T08:44:23+09:00"
     },
     "459580": {
       "symbol": "459580",
@@ -306,7 +313,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T08:12:44+09:00"
+      "last_run_at": "2026-12-14T08:44:23+09:00"
     },
     "0041J0": {
       "symbol": "0041J0",
@@ -327,8 +334,8 @@
           "entry_price": 1999.0,
           "qty": 999,
           "cost_krw": 1997001.0,
-          "target_price": 2065.0,
-          "net_pct": -1.01,
+          "target_price": 2045.0,
+          "net_pct": -1.06,
           "opened_at": "",
           "order_id": "",
           "source": "existing",
@@ -388,7 +395,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T08:12:44+09:00"
+      "last_run_at": "2026-12-14T08:44:23+09:00"
     },
     "0068Y0": {
       "symbol": "0068Y0",
@@ -409,8 +416,8 @@
           "entry_price": 1997.0,
           "qty": 500,
           "cost_krw": 998500.0,
-          "target_price": 2065.0,
-          "net_pct": -0.76,
+          "target_price": 2040.0,
+          "net_pct": -0.81,
           "opened_at": "",
           "order_id": "",
           "source": "existing",
@@ -470,7 +477,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T08:12:44+09:00"
+      "last_run_at": "2026-12-14T08:44:23+09:00"
     },
     "0072Z0": {
       "symbol": "0072Z0",
@@ -491,8 +498,8 @@
           "entry_price": 1979.0,
           "qty": 796,
           "cost_krw": 1575284.0,
-          "target_price": 2045.0,
-          "net_pct": -0.51,
+          "target_price": 2035.0,
+          "net_pct": -0.56,
           "opened_at": "",
           "order_id": "",
           "source": "existing",
@@ -552,7 +559,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T08:12:44+09:00"
+      "last_run_at": "2026-12-14T08:44:23+09:00"
     },
     "0093G0": {
       "symbol": "0093G0",
@@ -573,8 +580,8 @@
           "entry_price": 1978.0,
           "qty": 504,
           "cost_krw": 996912.0,
-          "target_price": 2045.0,
-          "net_pct": -0.31,
+          "target_price": 2020.0,
+          "net_pct": -0.36,
           "opened_at": "",
           "order_id": "",
           "source": "existing",
@@ -634,7 +641,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T08:12:44+09:00"
+      "last_run_at": "2026-12-14T08:44:23+09:00"
     },
     "482680": {
       "symbol": "482680",
@@ -655,8 +662,8 @@
           "entry_price": 2005.0,
           "qty": 498,
           "cost_krw": 998490.0,
-          "target_price": 2070.0,
-          "net_pct": 2.33,
+          "target_price": 2080.0,
+          "net_pct": 2.28,
           "opened_at": "",
           "order_id": "",
           "source": "existing",
@@ -716,7 +723,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T08:12:44+09:00"
+      "last_run_at": "2026-12-14T08:44:23+09:00"
     }
   },
   "account_holdings": [
