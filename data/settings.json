@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account_masked": "****6634",
-  "updated_at": "2026-12-13T23:50:00+09:00",
+  "updated_at": "2026-12-14T00:03:59+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true
@@ -24,8 +24,8 @@
     }
   },
   "adaptive": {
-    "enabled": false,
-    "note": "true 로 켜면 MA20·ATR14 로 하락률·익절률을 자동 조절한다. 기본은 종목별 설정값 그대로."
+    "enabled": true,
+    "note": "MA20·ATR14 기반 자동 매수/매도 간격 조절 활성화"
   },
   "price_buffer_pct": 0.0,
   "notify_events": [
