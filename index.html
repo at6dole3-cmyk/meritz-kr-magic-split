@@ -770,30 +770,49 @@
     var ret = Number(tot.return_pct || 0);
     var cap = (cfg.safety && (cfg.safety.max_capital_krw != null ? cfg.safety.max_capital_krw : cfg.safety.max_capital_usd)) || 0;
 
-    document.getElementById("bCash").textContent = fUsd(cash);
-    document.getElementById("bCap").textContent = fUsd(cap);
-    document.getElementById("bCost").textContent = fUsd(cost);
-    document.getElementById("bVal").textContent = fUsd(val);
-    var bPnl = document.getElementById("bPnl");
-    bPnl.textContent = (pnl > 0 ? "+" : "") + fUsd(pnl);
-    bPnl.className = "bal-val " + signCls(pnl);
-    var bRet = document.getElementById("bRet");
-    bRet.textContent = (ret > 0 ? "+" : "") + ret.toFixed(2) + "%";
-    bRet.className = "bal-val " + signCls(ret);
-    document.getElementById("sPnl").textContent = bPnl.textContent;
-    document.getElementById("sPnl").className = "bal-val " + signCls(pnl);
-    document.getElementById("sRet").textContent = bRet.textContent;
-    document.getElementById("sRet").className = "bal-val " + signCls(ret);
-
     var symCfgs = cfg.symbols || [];
     var symMap = pos.symbols || {};
+    var managedSet = {};
+    symCfgs.forEach(function (c) { managedSet[c.symbol] = true; });
+    var extHoldings = (pos.account_holdings || []).filter(function (h) { return h && h.symbol && !managedSet[h.symbol]; });
 
-    document.getElementById("balCountTh").textContent = "종목명(" + symCfgs.length + ")";
-    document.getElementById("balTbody").innerHTML = symCfgs.map(function (c) {
+    var extCost = 0, extVal = 0, extPnl = 0;
+    extHoldings.forEach(function (h) {
+      var q = Number(h.qty || 0);
+      var ap = Number(h.avg_price || 0);
+      var v = Number(h.value_krw || (Number(h.price || 0) * q));
+      var p = Number(h.pnl_krw || (v - ap * q));
+      extCost += ap * q;
+      extVal += v;
+      extPnl += p;
+    });
+
+    var totBalCost = cost + extCost;
+    var totBalVal = val + extVal;
+    var totBalPnl = pnl + extPnl;
+    var totBalRet = totBalCost > 0 ? (totBalPnl / totBalCost * 100) : ret;
+
+    document.getElementById("bCash").textContent = fUsd(cash);
+    document.getElementById("bCap").textContent = fUsd(cap);
+    document.getElementById("bCost").textContent = fUsd(totBalCost);
+    document.getElementById("bVal").textContent = fUsd(totBalVal);
+    var bPnl = document.getElementById("bPnl");
+    bPnl.textContent = (totBalPnl > 0 ? "+" : "") + fUsd(totBalPnl);
+    bPnl.className = "bal-val " + signCls(totBalPnl);
+    var bRet = document.getElementById("bRet");
+    bRet.textContent = (totBalRet > 0 ? "+" : "") + totBalRet.toFixed(2) + "%";
+    bRet.className = "bal-val " + signCls(totBalRet);
+    document.getElementById("sPnl").textContent = (pnl > 0 ? "+" : "") + fUsd(pnl);
+    document.getElementById("sPnl").className = "bal-val " + signCls(pnl);
+    document.getElementById("sRet").textContent = (ret > 0 ? "+" : "") + ret.toFixed(2) + "%";
+    document.getElementById("sRet").className = "bal-val " + signCls(ret);
+
+    document.getElementById("balCountTh").textContent = "종목명(" + (symCfgs.length + extHoldings.length) + ")";
+    var managedRows = symCfgs.map(function (c) {
       var s = symMap[c.symbol] || { price: 0, change_pct: 0, steps: [] };
       var filled = (s.steps || []).filter(function (x) { return x.status === "filled"; });
       var qty = filled.reduce(function (a, b) { return a + (b.qty || 0); }, 0);
-      var sCost = filled.reduce(function (a, b) { return a + (b.cost_usd || 0); }, 0);
+      var sCost = filled.reduce(function (a, b) { return a + (b.cost_krw != null ? b.cost_krw : (b.cost_usd || 0)); }, 0);
       var avg = qty > 0 ? (sCost / qty) : 0;
       var sPnl = qty > 0 && s.price ? (s.price * qty - sCost) : 0;
       var sRet = sCost > 0 ? (sPnl / sCost * 100) : 0;
@@ -802,11 +821,27 @@
         '<td>' + c.symbol + '<div style="font-weight:500;color:var(--muted);font-size:10.5px">' + (c.name || "") + '</div></td>' +
         '<td>' + (s.price ? Math.round(s.price).toLocaleString("ko-KR") : "-") + '</td>' +
         '<td><span class="chg-pill ' + signCls(chg) + '">' + (s.price ? chg.toFixed(2) : "-") + '</span></td>' +
-        '<td>' + (avg ? avg.toFixed(2) : "-") + '</td>' +
+        '<td>' + (avg ? Math.round(avg).toLocaleString("ko-KR") : "-") + '</td>' +
         '<td>' + qty + '</td>' +
-        '<td class="' + signCls(sPnl) + '">' + (qty ? sPnl.toFixed(2) : "-") + '</td>' +
+        '<td class="' + signCls(sPnl) + '">' + (qty ? Math.round(sPnl).toLocaleString("ko-KR") : "-") + '</td>' +
         '<td class="' + signCls(sRet) + '">' + (qty ? sRet.toFixed(2) : "-") + '</td></tr>';
     }).join("");
+    var extRows = extHoldings.map(function (h) {
+      var prc = Number(h.price || 0);
+      var avg = Number(h.avg_price || 0);
+      var qty = Number(h.qty || 0);
+      var hPnl = Number(h.pnl_krw || 0);
+      var hRet = Number(h.return_pct || 0);
+      return '<tr>' +
+        '<td>' + h.symbol + ' <span style="font-size:9px;padding:1px 4px;border-radius:3px;background:#e2e8f0;color:#475569;font-weight:700">기존</span><div style="font-weight:500;color:var(--muted);font-size:10.5px">' + (h.name || "") + '</div></td>' +
+        '<td>' + (prc ? Math.round(prc).toLocaleString("ko-KR") : "-") + '</td>' +
+        '<td>-</td>' +
+        '<td>' + (avg ? Math.round(avg).toLocaleString("ko-KR") : "-") + '</td>' +
+        '<td>' + qty.toLocaleString("ko-KR") + '</td>' +
+        '<td class="' + signCls(hPnl) + '">' + Math.round(hPnl).toLocaleString("ko-KR") + '</td>' +
+        '<td class="' + signCls(hRet) + '">' + hRet.toFixed(2) + '</td></tr>';
+    }).join("");
+    document.getElementById("balTbody").innerHTML = managedRows + extRows;
 
     var maxCols = 7;
     symCfgs.forEach(function (c) { if ((c.max_step || 5) > maxCols) maxCols = c.max_step; });
