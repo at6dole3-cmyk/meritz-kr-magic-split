@@ -4,7 +4,7 @@
   "updated_at": "2026-12-14T00:03:59+09:00",
   "mode": {
     "env": "REAL",
-    "dry_run": true
+    "dry_run": false
   },
   "fees": {
     "buy_pct": 0.00364,
@@ -15,7 +15,7 @@
   },
   "safety": {
     "max_capital_krw": 10000000,
-    "simulated_cash_krw": 10000000,
+    "simulated_cash_krw": 0,
     "max_orders_per_run": 10,
     "min_order_krw": 10000,
     "session": {
