@@ -1112,7 +1112,7 @@
     var a1 = document.querySelector(".sc-amt");
     if (d1) c.drop_pct = Math.abs(Number(d1.value || c.drop_pct));
     if (t1) c.target_pct = Math.abs(Number(t1.value || c.target_pct));
-    if (a1) (c.first_amount_krw != null ? c.first_amount_krw : c.first_amount_usd) = Number(a1.value || (c.first_amount_krw != null ? c.first_amount_krw : c.first_amount_usd));
+    if (a1) c.first_amount_krw = Number(a1.value || c.first_amount_krw || c.first_amount_usd || 700000);
     data.settings.updated_at = new Date().toISOString();
     var badge = document.getElementById("scBadge");
     if (badge) {
@@ -1126,7 +1126,7 @@
   document.getElementById("btnSaveGlobal").addEventListener("click", async function () {
     data.settings.fees.buy_pct = Number(document.getElementById("fBuyFee").value || 0.05);
     data.settings.fees.sell_pct = Number(document.getElementById("fSellFee").value || 0.05);
-    data.settings.(fees.tax_pct != null ? fees.tax_pct : fees.sec_pct) = Number(document.getElementById("fSecFee").value || 0.00206);
+    data.settings.fees.tax_pct = Number(document.getElementById("fSecFee").value || 0.0);
     data.settings.safety.max_capital_krw = Number(document.getElementById("fMaxCap").value || 5000);
     renderAll();
     await saveSettingsToGitHub(data.settings);
