@@ -787,10 +787,22 @@
       extPnl += p;
     });
 
-    var totBalCost = cost + extCost;
-    var totBalVal = val + extVal;
-    var totBalPnl = pnl + extPnl;
-    var totBalRet = totBalCost > 0 ? (totBalPnl / totBalCost * 100) : ret;
+    var managedCost = 0, managedVal = 0;
+    symCfgs.forEach(function (c) {
+      var s = symMap[c.symbol] || { price: 0, steps: [] };
+      var filled = (s.steps || []).filter(function (x) { return x.status === "filled"; });
+      var qty = filled.reduce(function (a, b) { return a + (b.qty || 0); }, 0);
+      var sCost = filled.reduce(function (a, b) { return a + (b.cost_krw != null ? b.cost_krw : (b.cost_usd || 0)); }, 0);
+      managedCost += sCost;
+      managedVal += (s.price && qty) ? (s.price * qty) : 0;
+    });
+    var managedPnl = managedVal - managedCost;
+    var managedRet = managedCost > 0 ? (managedPnl / managedCost * 100) : 0;
+
+    var totBalCost = managedCost + extCost;
+    var totBalVal = managedVal + extVal;
+    var totBalPnl = totBalVal - totBalCost;
+    var totBalRet = totBalCost > 0 ? (totBalPnl / totBalCost * 100) : 0;
 
     document.getElementById("bCash").textContent = fUsd(cash);
     document.getElementById("bCap").textContent = fUsd(cap);
