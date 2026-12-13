@@ -787,21 +787,27 @@
       extPnl += p;
     });
 
-    var managedCost = 0, managedVal = 0;
+    var managedCost = 0, managedVal = 0, managedPnl = 0;
+    function symFeePct(c) {
+      var f = cfg.fees || {};
+      var sp = c.sell_fee_pct != null ? Number(c.sell_fee_pct) : Number(f.sell_pct || 0);
+      var tp = c.tax_pct != null ? Number(c.tax_pct) : (c.tick === "stock" ? 0.20 : Number(f.tax_pct || 0));
+      return (sp + tp) / 100;
+    }
     symCfgs.forEach(function (c) {
       var s = symMap[c.symbol] || { price: 0, steps: [] };
       var filled = (s.steps || []).filter(function (x) { return x.status === "filled"; });
       var qty = filled.reduce(function (a, b) { return a + (b.qty || 0); }, 0);
       var sCost = filled.reduce(function (a, b) { return a + (b.cost_krw != null ? b.cost_krw : (b.cost_usd || 0)); }, 0);
+      var sVal = (s.price && qty) ? (s.price * qty) : 0;
+      var sellFee = Math.floor(sVal * symFeePct(c));
       managedCost += sCost;
-      managedVal += (s.price && qty) ? (s.price * qty) : 0;
+      managedVal += sVal;
+      if (qty > 0 && s.price) managedPnl += (sVal - sCost - sellFee);
     });
-    var managedPnl = managedVal - managedCost;
-    var managedRet = managedCost > 0 ? (managedPnl / managedCost * 100) : 0;
-
     var totBalCost = managedCost + extCost;
     var totBalVal = managedVal + extVal;
-    var totBalPnl = totBalVal - totBalCost;
+    var totBalPnl = managedPnl + extPnl;
     var totBalRet = totBalCost > 0 ? (totBalPnl / totBalCost * 100) : 0;
 
     document.getElementById("bCash").textContent = fUsd(cash);
@@ -826,7 +832,9 @@
       var qty = filled.reduce(function (a, b) { return a + (b.qty || 0); }, 0);
       var sCost = filled.reduce(function (a, b) { return a + (b.cost_krw != null ? b.cost_krw : (b.cost_usd || 0)); }, 0);
       var avg = qty > 0 ? (sCost / qty) : 0;
-      var sPnl = qty > 0 && s.price ? (s.price * qty - sCost) : 0;
+      var sVal = (s.price && qty) ? (s.price * qty) : 0;
+      var sellFee = Math.floor(sVal * symFeePct(c));
+      var sPnl = qty > 0 && s.price ? (sVal - sCost - sellFee) : 0;
       var sRet = sCost > 0 ? (sPnl / sCost * 100) : 0;
       var chg = Number(s.change_pct || 0);
       return '<tr data-sym="' + c.symbol + '">' +
