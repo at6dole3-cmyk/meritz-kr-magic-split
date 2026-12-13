@@ -802,10 +802,10 @@
     var bRet = document.getElementById("bRet");
     bRet.textContent = (totBalRet > 0 ? "+" : "") + totBalRet.toFixed(2) + "%";
     bRet.className = "bal-val " + signCls(totBalRet);
-    document.getElementById("sPnl").textContent = (pnl > 0 ? "+" : "") + fUsd(pnl);
-    document.getElementById("sPnl").className = "bal-val " + signCls(pnl);
-    document.getElementById("sRet").textContent = (ret > 0 ? "+" : "") + ret.toFixed(2) + "%";
-    document.getElementById("sRet").className = "bal-val " + signCls(ret);
+    document.getElementById("sPnl").textContent = (totBalPnl > 0 ? "+" : "") + fUsd(totBalPnl);
+    document.getElementById("sPnl").className = "bal-val " + signCls(totBalPnl);
+    document.getElementById("sRet").textContent = (totBalRet > 0 ? "+" : "") + totBalRet.toFixed(2) + "%";
+    document.getElementById("sRet").className = "bal-val " + signCls(totBalRet);
 
     document.getElementById("balCountTh").textContent = "종목명(" + (symCfgs.length + extHoldings.length) + ")";
     var managedRows = symCfgs.map(function (c) {
@@ -845,11 +845,11 @@
 
     var maxCols = 7;
     symCfgs.forEach(function (c) { if ((c.max_step || 5) > maxCols) maxCols = c.max_step; });
-    var th = '<tr><th>종목명(' + symCfgs.length + ')</th><th>등락</th><th>자동</th>';
+    var th = '<tr><th>종목명(' + (symCfgs.length + extHoldings.length) + ')</th><th>등락</th><th>자동</th>';
     for (var i = 1; i <= maxCols; i++) th += '<th>' + i + '차</th>';
     document.getElementById("stepsThead").innerHTML = th + '</tr>';
 
-    document.getElementById("stepsTbody").innerHTML = symCfgs.map(function (c) {
+    var managedStepRows = symCfgs.map(function (c) {
       var s = symMap[c.symbol] || { price: 0, change_pct: 0, steps: [] };
       var steps = s.steps || [];
       var chg = Number(s.change_pct || 0);
@@ -861,14 +861,29 @@
         var st = steps[k];
         if (k >= (c.max_step || 5)) row += '<td class="step-cell empty"></td>';
         else if (st && st.status === "filled") {
-          var cellVal = state.metric === "target" ? Number(st.target_price || 0).toFixed(1)
-            : state.metric === "pnl" ? ((s.price - st.entry_price) * st.qty).toFixed(1)
+          var cellVal = state.metric === "target" ? Math.round(Number(st.target_price || 0)).toLocaleString("ko-KR")
+            : state.metric === "pnl" ? Math.round((s.price - st.entry_price) * st.qty).toLocaleString("ko-KR")
             : Number(st.net_pct || 0).toFixed(2);
-          row += '<td class="step-cell filled ' + (state.metric === "target" ? "" : signCls(Number(cellVal))) + '">' + cellVal + '</td>';
+          row += '<td class="step-cell filled ' + (state.metric === "target" ? "" : signCls(Number(String(cellVal).replace(/,/g, "")))) + '">' + cellVal + '</td>';
         } else row += '<td class="step-cell empty">-</td>';
       }
       return row + '</tr>';
     }).join("");
+    var extStepRows = extHoldings.map(function (h) {
+      var hPnl = Number(h.pnl_krw || 0);
+      var hRet = Number(h.return_pct || 0);
+      var c1 = state.metric === "target" ? (Number(h.qty || 0).toLocaleString("ko-KR") + "주")
+        : state.metric === "pnl" ? Math.round(hPnl).toLocaleString("ko-KR")
+        : hRet.toFixed(2);
+      var row = '<tr>' +
+        '<td>' + h.symbol + ' <span style="font-size:9px;padding:1px 4px;border-radius:3px;background:#e2e8f0;color:#475569;font-weight:700">기존</span><div style="font-weight:500;color:var(--muted);font-size:10.5px">' + (h.name || "") + '</div></td>' +
+        '<td style="text-align:center">-</td>' +
+        '<td style="text-align:center"><span class="auto-badge m">M</span></td>' +
+        '<td class="step-cell filled ' + (state.metric === "target" ? "" : signCls(state.metric === "pnl" ? hPnl : hRet)) + '">' + c1 + '</td>';
+      for (var k = 1; k < maxCols; k++) row += '<td class="step-cell empty">-</td>';
+      return row + '</tr>';
+    }).join("");
+    document.getElementById("stepsTbody").innerHTML = managedStepRows + extStepRows;
 
     var hist = pos.history || [];
     document.getElementById("histCount").textContent = hist.length + "건";
