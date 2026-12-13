@@ -1,0 +1,284 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-13T23:50:00+09:00",
+  "account_masked": "****6634",
+  "mode": {
+    "env": "REAL",
+    "dry_run": true,
+    "run_mode": "live-data"
+  },
+  "cash_krw": 10000000,
+  "parking_qty": 0,
+  "totals": {
+    "cost_krw": 0,
+    "value_krw": 0,
+    "pnl_krw": 0,
+    "return_pct": 0,
+    "realized_pnl_krw": 0,
+    "filled_count": 0,
+    "symbols": 3
+  },
+  "symbols": {
+    "278530": {
+      "symbol": "278530",
+      "name": "KODEX 200TR",
+      "price": 28590,
+      "prev_close": 30410,
+      "change_pct": -5.99,
+      "ma20": 28987.5,
+      "rsi14": 56.53,
+      "atr_pct": 5.48,
+      "tick": 5,
+      "first_base_price": null,
+      "started": false,
+      "steps": [
+        {
+          "step": 1,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 2,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 3,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 4,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 5,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 6,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 7,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        }
+      ],
+      "alerts": [],
+      "last_run_at": "2026-12-13T23:50:00+09:00"
+    },
+    "161510": {
+      "symbol": "161510",
+      "name": "PLUS 고배당주",
+      "price": 21720,
+      "prev_close": 22420,
+      "change_pct": -3.12,
+      "ma20": 21569.25,
+      "rsi14": 69.03,
+      "atr_pct": 2.2,
+      "tick": 5,
+      "first_base_price": null,
+      "started": false,
+      "steps": [
+        {
+          "step": 1,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 2,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 3,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 4,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 5,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 6,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 7,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        }
+      ],
+      "alerts": [],
+      "last_run_at": "2026-12-13T23:50:00+09:00"
+    },
+    "459580": {
+      "symbol": "459580",
+      "name": "KODEX CD금리액티브(합성)",
+      "price": 1074400,
+      "prev_close": 1074295,
+      "change_pct": 0.01,
+      "ma20": 1074485.75,
+      "rsi14": 37.67,
+      "atr_pct": 0.03,
+      "tick": 5,
+      "first_base_price": null,
+      "started": false,
+      "steps": [
+        {
+          "step": 1,
+          "status": "empty",
+          "entry_price": 0,
+          "qty": 0,
+          "cost_krw": 0,
+          "target_price": 0,
+          "net_pct": 0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        }
+      ],
+      "alerts": [],
+      "last_run_at": "2026-12-13T23:50:00+09:00"
+    }
+  },
+  "history": [],
+  "last_run": {
+    "run_at": "2026-12-13T23:50:00+09:00",
+    "mode_label": "DRY_RUN · 실계좌 조회전용",
+    "orders": 0,
+    "notify": {
+      "sent": 0,
+      "failed": 0,
+      "channels": []
+    },
+    "notes": [
+      "금요일(2026-12-11) Yahoo .KS 종가 반영",
+      "1차 진입은 매매설정의 자동매매(A) 또는 엔진의 1차 신호로 시작"
+    ]
+  }
+}

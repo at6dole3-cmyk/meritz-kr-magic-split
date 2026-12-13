@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보 안내 · 메리츠 국내장 스플릿</title>
+<style>
+  body { margin: 0; background: #f0f9ff; color: #0c4a6e;
+         font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+         line-height: 1.65; font-size: 14px; }
+  main { max-width: 720px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 21px; color: #075985; margin: 0 0 6px; }
+  h2 { font-size: 15px; color: #075985; margin: 26px 0 8px; }
+  p, li { color: #0c4a6e; }
+  .lead { color: #4b7f9c; font-size: 13px; }
+  .box { background: #fff; border: 1px solid #bae6fd; border-radius: 12px; padding: 16px 18px; }
+  a { color: #0284c7; }
+  code { background: #e0f2fe; padding: 1px 5px; border-radius: 5px; font-size: 12.5px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>개인정보 안내</h1>
+  <p class="lead">메리츠 국내장(ETF) 매직스플릿 대시보드 · at6dole3-cmyk.github.io/meritz-kr-magic-split</p>
+
+  <div class="box">
+    <h2>이 사이트가 저장하는 것</h2>
+    <ul>
+      <li>화면 설정값은 브라우저(localStorage)에만 저장됩니다.</li>
+      <li>GitHub PAT 를 입력하면 <b>이 브라우저</b>에만 보관되고, 저장소 파일을 읽고 쓰는 데에만 씁니다.</li>
+      <li>서버로 보내는 개인정보는 없습니다. 이 사이트에는 메리츠 앱키가 없습니다.</li>
+    </ul>
+
+    <h2>주문은 어디서 나가나</h2>
+    <p>실제 주문은 비공개 엔진 저장소 <code>meritz-kr-magic-split-engine</code> 의 GitHub Actions 가
+      메리츠증권 Open API 로 냅니다. 앱키와 시크릿은 그 저장소 Secrets 에만 있고, 이 웹사이트는 접근하지 않습니다.</p>
+
+    <h2>안전장치</h2>
+    <p>기본값은 <code>DRY_RUN=true</code>(기록만)입니다. 실주문은 세 가지 잠금
+      (<code>DRY_RUN=false</code>, <code>REAL_TRADING_ENABLED=true</code>, 운용 상한 <code>MAX_CAPITAL_KRW</code>)과
+      국내 정규장 시간(09:00~15:20 KST)이 모두 맞아야 나갑니다.</p>
+
+    <h2>문의</h2>
+    <p>이 대시보드는 개인용입니다. 저장소: <a href="https://github.com/at6dole3-cmyk/meritz-kr-magic-split">github.com/at6dole3-cmyk/meritz-kr-magic-split</a></p>
+  </div>
+</main>
+</body>
+</html>
