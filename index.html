@@ -1083,7 +1083,7 @@
     var entry = num(c.first_entry && c.first_entry.price) || ((data.positions.symbols || {})[c.symbol] || {}).price || 0;
     var html = "";
     for (var i = 1; i <= rowsN; i++) {
-      var off = i >= maxN;
+      var off = i > maxN;
       var amt = Math.round(num(c.first_amount_krw, 700000) * Math.pow(num(c.step_factor, 1), i - 1));
       var base = entry > 0 ? entry : num(c.first_entry && c.first_entry.price) || 0;
       var trig = i === 1 ? (base || null)
