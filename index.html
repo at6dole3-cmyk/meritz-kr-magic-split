@@ -790,9 +790,8 @@
     var managedCost = 0, managedVal = 0, managedPnl = 0;
     function symFeePct(c) {
       var f = cfg.fees || {};
-      var sp = c.sell_fee_pct != null ? Number(c.sell_fee_pct) : Number(f.sell_pct || 0);
       var tp = c.tax_pct != null ? Number(c.tax_pct) : (c.tick === "stock" ? 0.20 : Number(f.tax_pct || 0));
-      return (sp + tp) / 100;
+      return tp / 100;
     }
     symCfgs.forEach(function (c) {
       var s = symMap[c.symbol] || { price: 0, steps: [] };
