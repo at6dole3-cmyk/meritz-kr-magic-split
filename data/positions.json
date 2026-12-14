@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T09:04:43+09:00",
+  "updated_at": "2026-12-14T09:16:25+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -11,9 +11,9 @@
   "parking_qty": 0,
   "totals": {
     "cost_krw": 6566426.0,
-    "value_krw": 6549655.0,
-    "pnl_krw": -16771.0,
-    "return_pct": -0.26,
+    "value_krw": 6566183.0,
+    "pnl_krw": -243.0,
+    "return_pct": -0.0,
     "realized_pnl_krw": 0.0,
     "filled_count": 5.0,
     "symbols": 8.0
@@ -22,12 +22,12 @@
     "278530": {
       "symbol": "278530",
       "name": "KODEX 200TR",
-      "price": 29105.0,
+      "price": 29190.0,
       "prev_close": 28590.0,
-      "change_pct": 1.8,
-      "ma20": 28992.75,
-      "rsi14": 52.14,
-      "atr_pct": 4.99,
+      "change_pct": 2.1,
+      "ma20": 28997.0,
+      "rsi14": 52.46,
+      "atr_pct": 4.98,
       "tick": 5.0,
       "first_base_price": null,
       "started": false,
@@ -131,19 +131,26 @@
           "step": 1,
           "price": 29105,
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-14T09:16:20+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 29190,
+          "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-14T09:04:39+09:00"
+      "last_run_at": "2026-12-14T09:16:20+09:00"
     },
     "161510": {
       "symbol": "161510",
       "name": "PLUS 고배당주",
-      "price": 21700.0,
+      "price": 21685.0,
       "prev_close": 21720.0,
-      "change_pct": -0.09,
-      "ma20": 21512.55,
-      "rsi14": 63.68,
-      "atr_pct": 2.05,
+      "change_pct": -0.16,
+      "ma20": 21511.8,
+      "rsi14": 63.38,
+      "atr_pct": 2.06,
       "tick": 5.0,
       "first_base_price": null,
       "started": false,
@@ -296,14 +303,21 @@
           "step": 1,
           "price": 21700,
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-14T09:16:20+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 21685,
+          "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-14T09:04:39+09:00"
+      "last_run_at": "2026-12-14T09:16:20+09:00"
     },
     "459580": {
       "symbol": "459580",
       "name": "KODEX CD금리액티브(합성)",
-      "price": 1074497.0,
+      "price": 1074495.0,
       "prev_close": 1074400.0,
       "change_pct": 0.01,
       "ma20": 1073171.95,
@@ -328,17 +342,17 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T09:04:39+09:00"
+      "last_run_at": "2026-12-14T09:16:20+09:00"
     },
     "0041J0": {
       "symbol": "0041J0",
       "name": "엘에스스팩1호",
-      "price": 1982.0,
+      "price": 1992.0,
       "prev_close": 1982.0,
-      "change_pct": 0.0,
-      "ma20": 1984.2,
-      "rsi14": 48.84,
-      "atr_pct": 0.79,
+      "change_pct": 0.5,
+      "ma20": 1984.7,
+      "rsi14": 54.17,
+      "atr_pct": 0.82,
       "tick": 1.0,
       "first_base_price": null,
       "started": true,
@@ -349,171 +363,7 @@
           "entry_price": 1999.0,
           "qty": 999,
           "cost_krw": 1997001.0,
-          "target_price": 2045.0,
-          "net_pct": -1.06,
-          "opened_at": "",
-          "order_id": "",
-          "source": "existing",
-          "simulated": false
-        },
-        {
-          "step": 2,
-          "status": "empty",
-          "entry_price": 0.0,
-          "qty": 0,
-          "cost_krw": 0.0,
-          "target_price": 0.0,
-          "net_pct": 0.0,
-          "opened_at": "",
-          "order_id": "",
-          "source": "",
-          "simulated": false
-        },
-        {
-          "step": 3,
-          "status": "empty",
-          "entry_price": 0.0,
-          "qty": 0,
-          "cost_krw": 0.0,
-          "target_price": 0.0,
-          "net_pct": 0.0,
-          "opened_at": "",
-          "order_id": "",
-          "source": "",
-          "simulated": false
-        },
-        {
-          "step": 4,
-          "status": "empty",
-          "entry_price": 0.0,
-          "qty": 0,
-          "cost_krw": 0.0,
-          "target_price": 0.0,
-          "net_pct": 0.0,
-          "opened_at": "",
-          "order_id": "",
-          "source": "",
-          "simulated": false
-        },
-        {
-          "step": 5,
-          "status": "empty",
-          "entry_price": 0.0,
-          "qty": 0,
-          "cost_krw": 0.0,
-          "target_price": 0.0,
-          "net_pct": 0.0,
-          "opened_at": "",
-          "order_id": "",
-          "source": "",
-          "simulated": false
-        }
-      ],
-      "alerts": [],
-      "last_run_at": "2026-12-14T09:04:39+09:00"
-    },
-    "0068Y0": {
-      "symbol": "0068Y0",
-      "name": "비엔케이제3호스팩",
-      "price": 1989.0,
-      "prev_close": 1985.0,
-      "change_pct": 0.2,
-      "ma20": 1987.9,
-      "rsi14": 48.31,
-      "atr_pct": 0.87,
-      "tick": 1.0,
-      "first_base_price": null,
-      "started": true,
-      "steps": [
-        {
-          "step": 1,
-          "status": "filled",
-          "entry_price": 1997.0,
-          "qty": 500,
-          "cost_krw": 998500.0,
           "target_price": 2055.0,
-          "net_pct": -0.61,
-          "opened_at": "",
-          "order_id": "",
-          "source": "existing",
-          "simulated": false
-        },
-        {
-          "step": 2,
-          "status": "empty",
-          "entry_price": 0.0,
-          "qty": 0,
-          "cost_krw": 0.0,
-          "target_price": 0.0,
-          "net_pct": 0.0,
-          "opened_at": "",
-          "order_id": "",
-          "source": "",
-          "simulated": false
-        },
-        {
-          "step": 3,
-          "status": "empty",
-          "entry_price": 0.0,
-          "qty": 0,
-          "cost_krw": 0.0,
-          "target_price": 0.0,
-          "net_pct": 0.0,
-          "opened_at": "",
-          "order_id": "",
-          "source": "",
-          "simulated": false
-        },
-        {
-          "step": 4,
-          "status": "empty",
-          "entry_price": 0.0,
-          "qty": 0,
-          "cost_krw": 0.0,
-          "target_price": 0.0,
-          "net_pct": 0.0,
-          "opened_at": "",
-          "order_id": "",
-          "source": "",
-          "simulated": false
-        },
-        {
-          "step": 5,
-          "status": "empty",
-          "entry_price": 0.0,
-          "qty": 0,
-          "cost_krw": 0.0,
-          "target_price": 0.0,
-          "net_pct": 0.0,
-          "opened_at": "",
-          "order_id": "",
-          "source": "",
-          "simulated": false
-        }
-      ],
-      "alerts": [],
-      "last_run_at": "2026-12-14T09:04:39+09:00"
-    },
-    "0072Z0": {
-      "symbol": "0072Z0",
-      "name": "KB제33호스팩",
-      "price": 1972.0,
-      "prev_close": 1972.0,
-      "change_pct": 0.0,
-      "ma20": 1972.45,
-      "rsi14": 52.94,
-      "atr_pct": 1.22,
-      "tick": 1.0,
-      "first_base_price": null,
-      "started": true,
-      "steps": [
-        {
-          "step": 1,
-          "status": "filled",
-          "entry_price": 1979.0,
-          "qty": 796,
-          "cost_krw": 1575284.0,
-          "target_price": 2035.0,
           "net_pct": -0.56,
           "opened_at": "",
           "order_id": "",
@@ -574,7 +424,171 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T09:04:39+09:00"
+      "last_run_at": "2026-12-14T09:16:20+09:00"
+    },
+    "0068Y0": {
+      "symbol": "0068Y0",
+      "name": "비엔케이제3호스팩",
+      "price": 1991.0,
+      "prev_close": 1985.0,
+      "change_pct": 0.3,
+      "ma20": 1988.0,
+      "rsi14": 49.45,
+      "atr_pct": 0.86,
+      "tick": 1.0,
+      "first_base_price": null,
+      "started": true,
+      "steps": [
+        {
+          "step": 1,
+          "status": "filled",
+          "entry_price": 1997.0,
+          "qty": 500,
+          "cost_krw": 998500.0,
+          "target_price": 2055.0,
+          "net_pct": -0.51,
+          "opened_at": "",
+          "order_id": "",
+          "source": "existing",
+          "simulated": false
+        },
+        {
+          "step": 2,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 3,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 4,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 5,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        }
+      ],
+      "alerts": [],
+      "last_run_at": "2026-12-14T09:16:20+09:00"
+    },
+    "0072Z0": {
+      "symbol": "0072Z0",
+      "name": "KB제33호스팩",
+      "price": 1979.0,
+      "prev_close": 1972.0,
+      "change_pct": 0.35,
+      "ma20": 1972.8,
+      "rsi14": 55.24,
+      "atr_pct": 1.25,
+      "tick": 1.0,
+      "first_base_price": null,
+      "started": true,
+      "steps": [
+        {
+          "step": 1,
+          "status": "filled",
+          "entry_price": 1979.0,
+          "qty": 796,
+          "cost_krw": 1575284.0,
+          "target_price": 2055.0,
+          "net_pct": -0.21,
+          "opened_at": "",
+          "order_id": "",
+          "source": "existing",
+          "simulated": false
+        },
+        {
+          "step": 2,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 3,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 4,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 5,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        }
+      ],
+      "alerts": [],
+      "last_run_at": "2026-12-14T09:16:20+09:00"
     },
     "0093G0": {
       "symbol": "0093G0",
@@ -656,7 +670,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T09:04:39+09:00"
+      "last_run_at": "2026-12-14T09:16:20+09:00"
     },
     "482680": {
       "symbol": "482680",
@@ -738,7 +752,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T09:04:39+09:00"
+      "last_run_at": "2026-12-14T09:16:20+09:00"
     }
   },
   "account_holdings": [
@@ -747,10 +761,10 @@
       "name": "엘에스스팩1호",
       "qty": 999,
       "avg_price": 1999.0,
-      "price": 1982.0,
-      "value_krw": 1980018.0,
-      "pnl_krw": -16983.0,
-      "return_pct": -0.85,
+      "price": 1992.0,
+      "value_krw": 1990008.0,
+      "pnl_krw": -6993.0,
+      "return_pct": -0.35,
       "kind": "주식일반"
     },
     {
@@ -758,10 +772,10 @@
       "name": "비엔케이제3호스팩",
       "qty": 500,
       "avg_price": 1997.0,
-      "price": 1989.0,
-      "value_krw": 994500.0,
-      "pnl_krw": -4000.0,
-      "return_pct": -0.4,
+      "price": 1991.0,
+      "value_krw": 995500.0,
+      "pnl_krw": -3000.0,
+      "return_pct": -0.3,
       "kind": "주식일반"
     },
     {
@@ -769,10 +783,10 @@
       "name": "KB제33호스팩",
       "qty": 796,
       "avg_price": 1979.0,
-      "price": 1972.0,
-      "value_krw": 1569712.0,
-      "pnl_krw": -5572.0,
-      "return_pct": -0.35,
+      "price": 1979.0,
+      "value_krw": 1575284.0,
+      "pnl_krw": 0.0,
+      "return_pct": 0.0,
       "kind": "주식일반"
     },
     {
