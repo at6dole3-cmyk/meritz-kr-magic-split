@@ -101,14 +101,21 @@ def switcher_html(brands: dict, app: dict) -> str:
     items = []
     for item in brands["switcher"]:
         current = item["id"] == app["id"]
-        cls = item["cls"] + (" current" if current else "")
+        cls = "broker-dd-item" + (" current" if current else "")
         aria = ' aria-current="page"' if current else ""
+        check = '<span class="dd-check">✓</span>' if current else ""
+        dot = f'<span class="broker-dot" style="background:{item["color"]}"></span>'
         items.append(
-            f'    <a class="bs-item {cls}" href="{item["url"]}"{aria}>'
-            f'{item["label"]} <span>{item["sub"]}</span></a>')
-    return ('  <nav class="broker-switch" aria-label="증권사 대시보드 전환">\n'
-            '    <span class="bs-label">증권사</span>\n'
-            + "\n".join(items) + "\n  </nav>")
+            f'          <a class="{cls}" href="{item["url"]}"{aria}>'
+            f'{dot}<span class="dd-label">{item["label"]}</span>{check}</a>'
+        )
+    return (
+        '<div class="broker-dd" id="brokerDd">\n'
+        f'        <button type="button" class="broker-dd-btn" id="brokerDdBtn" aria-expanded="false">{app["market_badge"]} <span class="dd-caret">▾</span></button>\n'
+        '        <div class="broker-dd-menu" id="brokerDdMenu" hidden>\n'
+        + "\n".join(items)
+        + '\n        </div>\n      </div>'
+    )
 
 
 def app_url(brands: dict, app_id: str) -> str:
