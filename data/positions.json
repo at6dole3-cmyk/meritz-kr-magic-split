@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:57:17+09:00",
+  "updated_at": "2026-12-14T15:02:26+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -11,8 +11,8 @@
   "parking_qty": 0,
   "totals": {
     "cost_krw": 173846.0,
-    "value_krw": 173604.0,
-    "pnl_krw": -243.0,
+    "value_krw": 173599.0,
+    "pnl_krw": -248.0,
     "return_pct": -0.14,
     "realized_pnl_krw": 0.0,
     "filled_count": 2.0,
@@ -22,11 +22,11 @@
     "278530": {
       "symbol": "278530",
       "name": "KODEX 200TR",
-      "price": 28890.0,
+      "price": 28875.0,
       "prev_close": 28590.0,
-      "change_pct": 1.05,
-      "ma20": 28982.0,
-      "rsi14": 51.33,
+      "change_pct": 1.0,
+      "ma20": 28981.25,
+      "rsi14": 51.27,
       "atr_pct": 5.06,
       "tick": 5.0,
       "first_base_price": 29060.0,
@@ -39,7 +39,7 @@
           "qty": 3,
           "cost_krw": 87183.17,
           "target_price": 30920.0,
-          "net_pct": -0.59,
+          "net_pct": -0.64,
           "opened_at": "2026-12-14T09:22:53+09:00",
           "order_id": "67629",
           "source": "auto",
@@ -147,16 +147,16 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-14T14:57:15+09:00"
+      "last_run_at": "2026-12-14T15:02:24+09:00"
     },
     "161510": {
       "symbol": "161510",
       "name": "PLUS 고배당주",
-      "price": 21735.0,
+      "price": 21745.0,
       "prev_close": 21720.0,
-      "change_pct": 0.07,
-      "ma20": 21514.3,
-      "rsi14": 64.24,
+      "change_pct": 0.12,
+      "ma20": 21514.8,
+      "rsi14": 64.35,
       "atr_pct": 2.08,
       "tick": 5.0,
       "first_base_price": 21665.0,
@@ -169,7 +169,7 @@
           "qty": 4,
           "cost_krw": 86663.15,
           "target_price": 22965.0,
-          "net_pct": 0.32,
+          "net_pct": 0.36,
           "opened_at": "2026-12-14T09:22:53+09:00",
           "order_id": "67683",
           "source": "auto",
@@ -326,7 +326,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-14T14:57:15+09:00"
+      "last_run_at": "2026-12-14T15:02:24+09:00"
     },
     "459580": {
       "symbol": "459580",
@@ -356,7 +356,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T14:57:15+09:00"
+      "last_run_at": "2026-12-14T15:02:24+09:00"
     }
   },
   "account_holdings": [
@@ -398,10 +398,10 @@
       "name": "미래에셋비전스팩8호",
       "qty": 504,
       "avg_price": 1978.0,
-      "price": 1980.0,
-      "value_krw": 997920.0,
-      "pnl_krw": 1008.0,
-      "return_pct": 0.1,
+      "price": 1969.0,
+      "value_krw": 992376.0,
+      "pnl_krw": -4536.0,
+      "return_pct": -0.46,
       "kind": "주식일반"
     },
     {
@@ -409,10 +409,10 @@
       "name": "PLUS 고배당주",
       "qty": 4,
       "avg_price": 21665.0,
-      "price": 21735.0,
-      "value_krw": 86940.0,
-      "pnl_krw": 280.0,
-      "return_pct": 0.32,
+      "price": 21745.0,
+      "value_krw": 86980.0,
+      "pnl_krw": 320.0,
+      "return_pct": 0.37,
       "kind": "주식일반"
     },
     {
@@ -420,10 +420,10 @@
       "name": "KODEX 200TR",
       "qty": 3,
       "avg_price": 29060.0,
-      "price": 28890.0,
-      "value_krw": 86670.0,
-      "pnl_krw": -510.0,
-      "return_pct": -0.58,
+      "price": 28880.0,
+      "value_krw": 86640.0,
+      "pnl_krw": -540.0,
+      "return_pct": -0.62,
       "kind": "주식일반"
     },
     {
