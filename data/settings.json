@@ -93,6 +93,26 @@
         "price": null
       },
       "note": "원화 파킹 전용 — 유휴 원화 자동 매수, 매수 자금 부족 시 강제 매도"
+    },
+    {
+      "symbol": "0227D0",
+      "name": "우리투자제1호스팩",
+      "market": "KOSDAQ",
+      "tick": "stock",
+      "auto": false,
+      "enabled": true,
+      "max_step": 5,
+      "sizing": "amount",
+      "first_amount_krw": 100000,
+      "step_factor": 1.0,
+      "drop_pct": 3.0,
+      "target_pct": 3.0,
+      "base_mode": "prev",
+      "first_entry": {
+        "mode": "manual",
+        "price": null
+      },
+      "note": "2026-12-14 상장 · 안전상 자동매매 OFF 상태로 추가"
     }
   ],
   "cash_parking": {
