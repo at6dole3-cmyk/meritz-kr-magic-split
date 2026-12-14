@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T08:44:26+09:00",
+  "updated_at": "2026-12-14T09:04:43+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -11,9 +11,9 @@
   "parking_qty": 0,
   "totals": {
     "cost_krw": 6566426.0,
-    "value_krw": 6547659.0,
-    "pnl_krw": -18767.0,
-    "return_pct": -0.29,
+    "value_krw": 6549655.0,
+    "pnl_krw": -16771.0,
+    "return_pct": -0.26,
     "realized_pnl_krw": 0.0,
     "filled_count": 5.0,
     "symbols": 8.0
@@ -22,12 +22,12 @@
     "278530": {
       "symbol": "278530",
       "name": "KODEX 200TR",
-      "price": 28590.0,
+      "price": 29105.0,
       "prev_close": 28590.0,
-      "change_pct": 0.0,
-      "ma20": 28967.0,
-      "rsi14": 50.14,
-      "atr_pct": 4.93,
+      "change_pct": 1.8,
+      "ma20": 28992.75,
+      "rsi14": 52.14,
+      "atr_pct": 4.99,
       "tick": 5.0,
       "first_base_price": null,
       "started": false,
@@ -124,18 +124,26 @@
           "simulated": false
         }
       ],
-      "alerts": [],
-      "last_run_at": "2026-12-14T08:44:23+09:00"
+      "alerts": [
+        {
+          "at": "2026-12-14T09:04:39+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 29105,
+          "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        }
+      ],
+      "last_run_at": "2026-12-14T09:04:39+09:00"
     },
     "161510": {
       "symbol": "161510",
       "name": "PLUS 고배당주",
-      "price": 21720.0,
+      "price": 21700.0,
       "prev_close": 21720.0,
-      "change_pct": 0.0,
-      "ma20": 21513.55,
-      "rsi14": 64.07,
-      "atr_pct": 1.98,
+      "change_pct": -0.09,
+      "ma20": 21512.55,
+      "rsi14": 63.68,
+      "atr_pct": 2.05,
       "tick": 5.0,
       "first_base_price": null,
       "started": false,
@@ -281,17 +289,24 @@
           "step": 1,
           "price": 21720,
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-14T09:04:39+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 21700,
+          "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-14T08:44:23+09:00"
+      "last_run_at": "2026-12-14T09:04:39+09:00"
     },
     "459580": {
       "symbol": "459580",
       "name": "KODEX CD금리액티브(합성)",
-      "price": 1074400.0,
+      "price": 1074497.0,
       "prev_close": 1074400.0,
-      "change_pct": 0.0,
-      "ma20": 1073167.1,
+      "change_pct": 0.01,
+      "ma20": 1073171.95,
       "rsi14": 100.0,
       "atr_pct": 0.01,
       "tick": 5.0,
@@ -313,7 +328,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T08:44:23+09:00"
+      "last_run_at": "2026-12-14T09:04:39+09:00"
     },
     "0041J0": {
       "symbol": "0041J0",
@@ -395,17 +410,17 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T08:44:23+09:00"
+      "last_run_at": "2026-12-14T09:04:39+09:00"
     },
     "0068Y0": {
       "symbol": "0068Y0",
       "name": "비엔케이제3호스팩",
-      "price": 1985.0,
+      "price": 1989.0,
       "prev_close": 1985.0,
-      "change_pct": 0.0,
-      "ma20": 1987.7,
-      "rsi14": 45.88,
-      "atr_pct": 0.85,
+      "change_pct": 0.2,
+      "ma20": 1987.9,
+      "rsi14": 48.31,
+      "atr_pct": 0.87,
       "tick": 1.0,
       "first_base_price": null,
       "started": true,
@@ -416,8 +431,8 @@
           "entry_price": 1997.0,
           "qty": 500,
           "cost_krw": 998500.0,
-          "target_price": 2040.0,
-          "net_pct": -0.81,
+          "target_price": 2055.0,
+          "net_pct": -0.61,
           "opened_at": "",
           "order_id": "",
           "source": "existing",
@@ -477,7 +492,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T08:44:23+09:00"
+      "last_run_at": "2026-12-14T09:04:39+09:00"
     },
     "0072Z0": {
       "symbol": "0072Z0",
@@ -559,7 +574,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T08:44:23+09:00"
+      "last_run_at": "2026-12-14T09:04:39+09:00"
     },
     "0093G0": {
       "symbol": "0093G0",
@@ -641,7 +656,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T08:44:23+09:00"
+      "last_run_at": "2026-12-14T09:04:39+09:00"
     },
     "482680": {
       "symbol": "482680",
@@ -723,7 +738,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T08:44:23+09:00"
+      "last_run_at": "2026-12-14T09:04:39+09:00"
     }
   },
   "account_holdings": [
@@ -743,10 +758,10 @@
       "name": "비엔케이제3호스팩",
       "qty": 500,
       "avg_price": 1997.0,
-      "price": 1985.0,
-      "value_krw": 992500.0,
-      "pnl_krw": -6000.0,
-      "return_pct": -0.6,
+      "price": 1989.0,
+      "value_krw": 994500.0,
+      "pnl_krw": -4000.0,
+      "return_pct": -0.4,
       "kind": "주식일반"
     },
     {
