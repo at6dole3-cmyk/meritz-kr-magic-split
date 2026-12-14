@@ -14,7 +14,7 @@
     "note": "위탁수수료 0% 이벤트 + 유관기관 제비용 0.00364%. 국내 ETF 는 증권거래세 0%."
   },
   "safety": {
-    "max_capital_krw": 1000000,
+    "max_capital_krw": 10000000,
     "simulated_cash_krw": 0,
     "max_orders_per_run": 10,
     "min_order_krw": 10000,
@@ -99,20 +99,20 @@
       "name": "우리투자제1호스팩",
       "market": "KOSDAQ",
       "tick": "stock",
-      "auto": false,
+      "auto": true,
       "enabled": true,
       "max_step": 5,
       "sizing": "amount",
-      "first_amount_krw": 100000,
+      "first_amount_krw": 1000000,
       "step_factor": 1.0,
-      "drop_pct": 3.0,
-      "target_pct": 3.0,
+      "drop_pct": 1.0,
+      "target_pct": 1.0,
       "base_mode": "prev",
       "first_entry": {
-        "mode": "manual",
-        "price": null
+        "mode": "price",
+        "price": 1850
       },
-      "note": "2026-12-14 상장 · 안전상 자동매매 OFF 상태로 추가"
+      "note": "1,850원 이하 1차 진입 · 매 차수 100만 원 (-1%/+1%)"
     }
   ],
   "cash_parking": {
