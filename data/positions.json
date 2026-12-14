@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:17:31+09:00",
+  "updated_at": "2026-12-14T14:22:23+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -11,9 +11,9 @@
   "parking_qty": 0,
   "totals": {
     "cost_krw": 173846.0,
-    "value_krw": 173484.0,
-    "pnl_krw": -363.0,
-    "return_pct": -0.21,
+    "value_krw": 173464.0,
+    "pnl_krw": -383.0,
+    "return_pct": -0.22,
     "realized_pnl_krw": 0.0,
     "filled_count": 2.0,
     "symbols": 3.0
@@ -147,16 +147,16 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-14T14:17:29+09:00"
+      "last_run_at": "2026-12-14T14:22:21+09:00"
     },
     "161510": {
       "symbol": "161510",
       "name": "PLUS 고배당주",
-      "price": 21705.0,
+      "price": 21700.0,
       "prev_close": 21720.0,
-      "change_pct": -0.07,
-      "ma20": 21512.8,
-      "rsi14": 63.78,
+      "change_pct": -0.09,
+      "ma20": 21512.55,
+      "rsi14": 63.68,
       "atr_pct": 2.08,
       "tick": 5.0,
       "first_base_price": 21665.0,
@@ -169,7 +169,7 @@
           "qty": 4,
           "cost_krw": 86663.15,
           "target_price": 22965.0,
-          "net_pct": 0.18,
+          "net_pct": 0.15,
           "opened_at": "2026-12-14T09:22:53+09:00",
           "order_id": "67683",
           "source": "auto",
@@ -326,7 +326,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-14T14:17:29+09:00"
+      "last_run_at": "2026-12-14T14:22:21+09:00"
     },
     "459580": {
       "symbol": "459580",
@@ -356,7 +356,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-14T14:17:29+09:00"
+      "last_run_at": "2026-12-14T14:22:21+09:00"
     }
   },
   "account_holdings": [
@@ -376,10 +376,10 @@
       "name": "비엔케이제3호스팩",
       "qty": 500,
       "avg_price": 1997.0,
-      "price": 1982.0,
-      "value_krw": 991000.0,
-      "pnl_krw": -7500.0,
-      "return_pct": -0.75,
+      "price": 1985.0,
+      "value_krw": 992500.0,
+      "pnl_krw": -6000.0,
+      "return_pct": -0.6,
       "kind": "주식일반"
     },
     {
@@ -409,10 +409,10 @@
       "name": "PLUS 고배당주",
       "qty": 4,
       "avg_price": 21665.0,
-      "price": 21705.0,
-      "value_krw": 86820.0,
-      "pnl_krw": 160.0,
-      "return_pct": 0.18,
+      "price": 21700.0,
+      "value_krw": 86800.0,
+      "pnl_krw": 140.0,
+      "return_pct": 0.16,
       "kind": "주식일반"
     },
     {
@@ -420,10 +420,10 @@
       "name": "KODEX 200TR",
       "qty": 3,
       "avg_price": 29060.0,
-      "price": 28900.0,
-      "value_krw": 86700.0,
-      "pnl_krw": -480.0,
-      "return_pct": -0.55,
+      "price": 28895.0,
+      "value_krw": 86685.0,
+      "pnl_krw": -495.0,
+      "return_pct": -0.57,
       "kind": "주식일반"
     },
     {
