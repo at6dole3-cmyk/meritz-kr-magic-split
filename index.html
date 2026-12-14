@@ -368,7 +368,7 @@
       </div>
       <div class="bal-grid num">
         <div class="bal-row"><span class="bal-lbl">예수금D2</span><span class="bal-val" id="bCash">0원</span></div>
-        <div class="bal-row"><span class="bal-lbl">운용한도</span><span class="bal-val" id="bCap">5,000원</span></div>
+        <div class="bal-row"><span class="bal-lbl">추정자산</span><span class="bal-val" id="bCap">0원</span></div>
         <div class="bal-row"><span class="bal-lbl">매입금액</span><span class="bal-val" id="bCost">0원</span></div>
         <div class="bal-row"><span class="bal-lbl">평가손익</span><span class="bal-val" id="bPnl">0원</span></div>
         <div class="bal-row"><span class="bal-lbl">평가금액</span><span class="bal-val" id="bVal">0원</span></div>
@@ -797,7 +797,7 @@
     var totBalRet = totBalCost > 0 ? (totBalPnl / totBalCost * 100) : 0;
 
     document.getElementById("bCash").textContent = fUsd(cash);
-    document.getElementById("bCap").textContent = fUsd(cap);
+    document.getElementById("bCap").textContent = fUsd(cash + totBalVal);
     document.getElementById("bCost").textContent = fUsd(totBalCost);
     document.getElementById("bVal").textContent = fUsd(totBalVal);
     var bPnl = document.getElementById("bPnl");
