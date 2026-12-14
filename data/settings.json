@@ -7,11 +7,11 @@
     "dry_run": false
   },
   "fees": {
-    "buy_pct": 0.00364,
-    "sell_pct": 0.00364,
+    "buy_pct": 0.005,
+    "sell_pct": 0.005,
     "tax_pct": 0.0,
     "extra_sell_pct": 0.0,
-    "note": "위탁수수료 0% 이벤트 + 유관기관 제비용 0.00364%. 국내 ETF 는 증권거래세 0%."
+    "note": "2027 프라임 플랜(1억~10억 구간) 기준 0.005% 보수적 반영. 국내 ETF 는 증권거래세 0%."
   },
   "safety": {
     "max_capital_krw": 1000000,
