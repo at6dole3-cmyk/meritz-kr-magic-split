@@ -772,20 +772,7 @@
 
     var symCfgs = cfg.symbols || [];
     var symMap = pos.symbols || {};
-    var managedSet = {};
-    symCfgs.forEach(function (c) { managedSet[c.symbol] = true; });
-    var extHoldings = (pos.account_holdings || []).filter(function (h) { return h && h.symbol && !managedSet[h.symbol]; });
-
-    var extCost = 0, extVal = 0, extPnl = 0;
-    extHoldings.forEach(function (h) {
-      var q = Number(h.qty || 0);
-      var ap = Number(h.avg_price || 0);
-      var v = Number(h.value_krw || (Number(h.price || 0) * q));
-      var p = Number(h.pnl_krw || (v - ap * q));
-      extCost += ap * q;
-      extVal += v;
-      extPnl += p;
-    });
+    var extHoldings = [];
 
     var managedCost = 0, managedVal = 0, managedPnl = 0;
     function symFeePct(c) {
@@ -804,9 +791,9 @@
       managedVal += sVal;
       if (qty > 0 && s.price) managedPnl += (sVal - sCost - sellFee);
     });
-    var totBalCost = managedCost + extCost;
-    var totBalVal = managedVal + extVal;
-    var totBalPnl = managedPnl + extPnl;
+    var totBalCost = managedCost;
+    var totBalVal = managedVal;
+    var totBalPnl = managedPnl;
     var totBalRet = totBalCost > 0 ? (totBalPnl / totBalCost * 100) : 0;
 
     document.getElementById("bCash").textContent = fUsd(cash);
