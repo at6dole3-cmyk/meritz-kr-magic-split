@@ -128,7 +128,7 @@
     <h1>압축 파일 하나로,<br><span class="r">24시간 자동매매</span>를 내 PC에서</h1>
     <p class="lead">
       지금은 GitHub Actions가 5분마다 대신 돌리고 있습니다. 이 러너를 미니 PC에 깔면
-      <b>국내장·미국장 정규장에는 12초마다</b>, 장외에는 5분에 한 번만 돌며
+      <b>국내장·미국장 정규장에는 5초마다</b>, 장외에는 5분에 한 번만 돌며
       차수 매수·익절을 판단하고, 폰 대시보드도 <b>1분 안에</b> 최신으로 맞춰 줍니다.
     </p>
 
@@ -147,9 +147,9 @@
   <h2><span class="n">01</span> 무엇이 달라지나요</h2>
   <div class="cards">
     <div class="card">
-      <div class="big">12초</div>
+      <div class="big">5초</div>
       <h3>반응 속도</h3>
-      <p>정규장 동안 12초 간격으로 시세·차수를 확인합니다. 5분 간격 클라우드 실행보다 훨씬 촘촘합니다.</p>
+      <p>정규장 동안 5초 간격으로 시세·차수를 확인합니다. 5분 간격 클라우드 실행보다 훨씬 촘촘합니다.</p>
     </div>
     <div class="card">
       <div class="big">24시간</div>
@@ -203,7 +203,7 @@
     </li>
     <li>
       <b>2_매직스플릿_상시실행.bat</b> 더블클릭
-      <span class="sub">검은 창에 <span class="mono">[kr] OK 성공 · 2.1초</span> 줄이 12초마다 올라오면 정상.
+      <span class="sub">검은 창에 <span class="mono">[kr] OK 성공 · 2.1초</span> 줄이 5초마다 올라오면 정상.
         창은 최소화해 두세요. <b>닫으면 자동매매가 멈춥니다.</b></span>
     </li>
     <li>
@@ -230,7 +230,7 @@
     <tr><td><span class="mono">4_상태점검.bat</span></td><td>키·저장소·권한·차수·로그 진단.</td></tr>
     <tr><td><span class="mono">5_깃허브_자동매매_예약끄기.bat</span></td><td>GitHub Actions 예약 실행 끄기/켜기, 차수 상태 재정렬.</td></tr>
     <tr><td><span class="mono">run_forever.py</span></td><td>러너 본체(스케줄·재시도·대시보드 업로드).</td></tr>
-    <tr><td><span class="mono">config.runner.json</span></td><td>실행 간격(기본 12초)·장외 주기(5분)·업로드 주기(60초) 설정.</td></tr>
+    <tr><td><span class="mono">config.runner.json</span></td><td>실행 간격(기본 5초)·장외 주기(5분)·업로드 주기(60초) 설정.</td></tr>
     <tr><td><span class="mono">.env</span></td><td>★ 설치할 때 입력한 비밀키가 저장되는 곳. <b>이 PC에만</b> 있습니다.</td></tr>
     <tr><td><span class="mono">README_가이드.txt</span></td><td>같은 내용을 메모장으로 볼 수 있는 단계별 안내 + 문제 해결.</td></tr>
   </table>
