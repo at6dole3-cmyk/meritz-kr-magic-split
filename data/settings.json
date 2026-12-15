@@ -24,8 +24,8 @@
     }
   },
   "adaptive": {
-    "enabled": true,
-    "note": "MA20·ATR14 기반 자동 매수/매도 간격 조절 활성화"
+    "enabled": false,
+    "note": "고정 간격 모드 (설정한 drop_pct/target_pct 그대로 적용)"
   },
   "price_buffer_pct": 0.0,
   "notify_events": [
