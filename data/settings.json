@@ -24,8 +24,8 @@
     }
   },
   "adaptive": {
-    "enabled": false,
-    "note": "고정 간격 모드 (설정한 drop_pct/target_pct 그대로 적용)"
+    "enabled": true,
+    "note": "MA20 기준 설정폭(0.85~1.25배) 좁은 가변 간격"
   },
   "price_buffer_pct": 0.0,
   "notify_events": [
