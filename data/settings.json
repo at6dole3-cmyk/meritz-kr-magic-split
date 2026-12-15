@@ -116,7 +116,7 @@
     }
   ],
   "cash_parking": {
-    "enabled": true,
+    "enabled": false,
     "symbol": "459580",
     "market": "KOSPI",
     "tick": "etf",
