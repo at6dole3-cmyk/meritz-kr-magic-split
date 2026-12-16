@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account_masked": "****6634",
-  "updated_at": "2026-12-14T00:03:59+09:00",
+  "updated_at": "2026-12-17T07:59:14+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -113,6 +113,26 @@
         "price": 1850
       },
       "note": "1,850원 이하 100만 원 1회만 매수 (타 계획 무변경)"
+    },
+    {
+      "symbol": "305720",
+      "name": "KODEX 2차전지산업",
+      "market": "KOSPI",
+      "tick": "etf",
+      "auto": true,
+      "enabled": true,
+      "max_step": 5,
+      "sizing": "amount",
+      "first_amount_krw": 100000,
+      "step_factor": 1,
+      "drop_pct": 7.0,
+      "target_pct": 7.0,
+      "base_mode": "prev",
+      "first_entry": {
+        "mode": "price",
+        "price": 13390
+      },
+      "note": "2차전지 대표 ETF — 총 50만 원(1차 10만×5차) · -7%/+7% · 12-16 종가 13,390원 이하에서만 1차 진입(갭상승 추격 방지)"
     }
   ],
   "cash_parking": {
