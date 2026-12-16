@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T08:28:27+09:00",
+  "updated_at": "2026-12-17T08:33:43+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -152,7 +152,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-17T08:28:26+09:00",
+      "last_run_at": "2026-12-17T08:33:42+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -340,7 +340,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-17T08:28:26+09:00",
+      "last_run_at": "2026-12-17T08:33:42+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -379,13 +379,6 @@
         }
       ],
       "alerts": [
-        {
-          "at": "2026-12-17T06:48:30+09:00",
-          "kind": "buy",
-          "step": 1,
-          "price": 1074715,
-          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
-        },
         {
           "at": "2026-12-17T06:53:36+09:00",
           "kind": "buy",
@@ -518,9 +511,16 @@
           "step": 1,
           "price": 1074715,
           "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-17T08:33:42+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 1074715,
+          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-17T08:28:26+09:00",
+      "last_run_at": "2026-12-17T08:33:42+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -611,7 +611,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-17T08:28:26+09:00",
+      "last_run_at": "2026-12-17T08:33:42+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -702,7 +702,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-17T08:28:26+09:00",
+      "last_run_at": "2026-12-17T08:33:42+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
