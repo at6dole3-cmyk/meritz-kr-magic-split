@@ -123,16 +123,16 @@
       "enabled": true,
       "max_step": 5,
       "sizing": "amount",
-      "first_amount_krw": 100000,
+      "first_amount_krw": 300000,
       "step_factor": 1,
       "drop_pct": 7.0,
       "target_pct": 7.0,
       "base_mode": "prev",
       "first_entry": {
         "mode": "price",
-        "price": 13190
+        "price": 13390
       },
-      "note": "2차전지 대표 ETF — 총 50만 원(1차 10만×5차) · -7%/+7% · 1차는 13,190원(-1.5%) 이하에서만 진입, 보유가 0주가 되면 재진입 없이 종료(stop_after_clear)",
+      "note": "모의 8호 추천 종목 — 총 150만 원(1차 20% 30만 원×5차) · -7%/+7% · 1차는 13,390원(어제 종가) 이하에서만 진입, 보유가 0주가 되면 재진입 없이 종료(stop_after_clear)",
       "stop_after_clear": true
     }
   ],
