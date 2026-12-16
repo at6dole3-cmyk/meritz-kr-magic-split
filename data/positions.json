@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T07:56:31+09:00",
+  "updated_at": "2026-12-17T08:02:01+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -21,7 +21,7 @@
     "return_pct": -1.9,
     "realized_pnl_krw": 0.0,
     "filled_count": 4.0,
-    "symbols": 4.0
+    "symbols": 5.0
   },
   "symbols": {
     "278530": {
@@ -152,7 +152,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-17T07:56:30+09:00",
+      "last_run_at": "2026-12-17T08:02:00+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -338,7 +338,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-17T07:56:30+09:00",
+      "last_run_at": "2026-12-17T08:02:00+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -375,13 +375,6 @@
         }
       ],
       "alerts": [
-        {
-          "at": "2026-12-17T06:17:55+09:00",
-          "kind": "buy",
-          "step": 1,
-          "price": 1074715,
-          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
-        },
         {
           "at": "2026-12-17T06:23:01+09:00",
           "kind": "buy",
@@ -514,9 +507,16 @@
           "step": 1,
           "price": 1074715,
           "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-17T08:02:00+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 1074715,
+          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-17T07:56:30+09:00",
+      "last_run_at": "2026-12-17T08:02:00+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -605,7 +605,96 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-17T07:56:30+09:00",
+      "last_run_at": "2026-12-17T08:02:00+09:00",
+      "auto": true,
+      "manual_lock": false,
+      "manual_lock_reason": "",
+      "manual_lock_at": "",
+      "qty_mismatch_warning": "",
+      "broker_qty": 0,
+      "expected_qty": 0
+    },
+    "305720": {
+      "symbol": "305720",
+      "name": "KODEX 2차전지산업",
+      "price": 13390.0,
+      "prev_close": 13390.0,
+      "change_pct": 0.0,
+      "ma20": 12505.0,
+      "rsi14": 62.21,
+      "atr_pct": 4.28,
+      "tick": 5.0,
+      "first_base_price": null,
+      "started": false,
+      "steps": [
+        {
+          "step": 1,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 2,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 3,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 4,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 5,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        }
+      ],
+      "alerts": [],
+      "last_run_at": "2026-12-17T08:02:00+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
