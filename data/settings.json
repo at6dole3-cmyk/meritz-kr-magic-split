@@ -25,7 +25,7 @@
   },
   "adaptive": {
     "enabled": false,
-    "note": "매수·매도 4.5% 기준 좁은 가변(0.85~1.25배)"
+    "note": "추천 고정값 (200TR 4.0/4.5% · 고배당주 3.0/3.5%)"
   },
   "price_buffer_pct": 0.0,
   "notify_events": [
@@ -45,7 +45,7 @@
       "sizing": "amount",
       "first_amount_krw": 100000,
       "step_factor": 1.0,
-      "drop_pct": 4.5,
+      "drop_pct": 4.0,
       "target_pct": 4.5,
       "base_mode": "prev",
       "first_entry": {
@@ -65,8 +65,8 @@
       "sizing": "amount",
       "first_amount_krw": 100000,
       "step_factor": 1.0,
-      "drop_pct": 4.5,
-      "target_pct": 4.5,
+      "drop_pct": 3.0,
+      "target_pct": 3.5,
       "base_mode": "prev",
       "first_entry": {
         "mode": "manual",
