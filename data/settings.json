@@ -24,7 +24,7 @@
     }
   },
   "adaptive": {
-    "enabled": true,
+    "enabled": false,
     "note": "매수·매도 4.5% 기준 좁은 가변(0.85~1.25배)"
   },
   "price_buffer_pct": 0.0,
