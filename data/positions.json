@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T13:00:56+09:00",
+  "updated_at": "2026-12-17T13:02:07+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -17,9 +17,9 @@
   "parking_qty": 0,
   "totals": {
     "cost_krw": 552030.0,
-    "value_krw": 543215.0,
-    "pnl_krw": -8815.0,
-    "return_pct": -1.6,
+    "value_krw": 542810.0,
+    "pnl_krw": -9220.0,
+    "return_pct": -1.67,
     "realized_pnl_krw": 3789.0,
     "filled_count": 4.0,
     "symbols": 5.0
@@ -28,12 +28,12 @@
     "278530": {
       "symbol": "278530",
       "name": "KODEX 200TR",
-      "price": 29005.0,
+      "price": 28970.0,
       "prev_close": 28420.0,
-      "change_pct": 2.06,
-      "ma20": 28946.5,
-      "rsi14": 55.39,
-      "atr_pct": 4.85,
+      "change_pct": 1.94,
+      "ma20": 28944.75,
+      "rsi14": 55.24,
+      "atr_pct": 4.86,
       "tick": 5.0,
       "first_base_price": 29060.0,
       "started": true,
@@ -45,7 +45,7 @@
           "qty": 3,
           "cost_krw": 87183.17,
           "target_price": 30370.0,
-          "net_pct": -0.2,
+          "net_pct": -0.32,
           "opened_at": "2026-12-14T09:22:53+09:00",
           "order_id": "67629",
           "source": "auto",
@@ -153,7 +153,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-17T13:00:54+09:00",
+      "last_run_at": "2026-12-17T13:02:05+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -169,12 +169,12 @@
     "161510": {
       "symbol": "161510",
       "name": "PLUS 고배당주",
-      "price": 20645.0,
+      "price": 20635.0,
       "prev_close": 20610.0,
-      "change_pct": 0.17,
-      "ma20": 21393.15,
-      "rsi14": 44.89,
-      "atr_pct": 2.56,
+      "change_pct": 0.12,
+      "ma20": 21392.65,
+      "rsi14": 44.75,
+      "atr_pct": 2.57,
       "tick": 5.0,
       "first_base_price": 21665.0,
       "started": true,
@@ -186,7 +186,7 @@
           "qty": 4,
           "cost_krw": 86663.15,
           "target_price": 22425.0,
-          "net_pct": -4.71,
+          "net_pct": -4.76,
           "opened_at": "2026-12-14T09:22:53+09:00",
           "order_id": "67683",
           "source": "auto",
@@ -199,7 +199,7 @@
           "qty": 4,
           "cost_krw": 83923.05,
           "target_price": 21720.0,
-          "net_pct": -1.6,
+          "net_pct": -1.65,
           "opened_at": "2026-12-15T10:26:16+09:00",
           "order_id": "119513",
           "source": "auto",
@@ -343,7 +343,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-17T13:00:54+09:00",
+      "last_run_at": "2026-12-17T13:02:05+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -384,34 +384,6 @@
         }
       ],
       "alerts": [
-        {
-          "at": "2026-12-17T12:55:17+09:00",
-          "kind": "buy",
-          "step": 1,
-          "price": 1075025,
-          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
-        },
-        {
-          "at": "2026-12-17T12:56:02+09:00",
-          "kind": "buy",
-          "step": 1,
-          "price": 1075025,
-          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
-        },
-        {
-          "at": "2026-12-17T12:56:17+09:00",
-          "kind": "buy",
-          "step": 1,
-          "price": 1075025,
-          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
-        },
-        {
-          "at": "2026-12-17T12:56:33+09:00",
-          "kind": "buy",
-          "step": 1,
-          "price": 1075025,
-          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
-        },
         {
           "at": "2026-12-17T12:56:49+09:00",
           "kind": "buy",
@@ -523,9 +495,37 @@
           "step": 1,
           "price": 1075027,
           "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-17T13:01:27+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 1075030,
+          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-17T13:01:38+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 1075030,
+          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-17T13:01:52+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 1075027,
+          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-17T13:02:05+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 1075027,
+          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-17T13:00:54+09:00",
+      "last_run_at": "2026-12-17T13:02:05+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -618,7 +618,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-17T13:00:54+09:00",
+      "last_run_at": "2026-12-17T13:02:05+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -634,11 +634,11 @@
     "305720": {
       "symbol": "305720",
       "name": "KODEX 2차전지산업",
-      "price": 13230.0,
+      "price": 13220.0,
       "prev_close": 13390.0,
-      "change_pct": -1.19,
-      "ma20": 12497.0,
-      "rsi14": 60.02,
+      "change_pct": -1.27,
+      "ma20": 12496.5,
+      "rsi14": 59.89,
       "atr_pct": 4.48,
       "tick": 5.0,
       "first_base_price": 13375.0,
@@ -651,7 +651,7 @@
           "qty": 22,
           "cost_krw": 294260.71,
           "target_price": 14315.0,
-          "net_pct": -1.09,
+          "net_pct": -1.17,
           "opened_at": "2026-12-17T09:00:05+09:00",
           "order_id": "38216",
           "source": "auto",
@@ -711,7 +711,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-17T13:00:54+09:00",
+      "last_run_at": "2026-12-17T13:02:05+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -775,10 +775,10 @@
       "name": "PLUS 고배당주",
       "qty": 8,
       "avg_price": 21323.0,
-      "price": 20640.0,
-      "value_krw": 165120.0,
-      "pnl_krw": -5460.0,
-      "return_pct": -3.2,
+      "price": 20635.0,
+      "value_krw": 165080.0,
+      "pnl_krw": -5500.0,
+      "return_pct": -3.22,
       "kind": "주식일반"
     },
     {
@@ -786,10 +786,10 @@
       "name": "KODEX 200TR",
       "qty": 3,
       "avg_price": 28548.0,
-      "price": 29005.0,
-      "value_krw": 87015.0,
-      "pnl_krw": 1372.0,
-      "return_pct": 1.6,
+      "price": 28970.0,
+      "value_krw": 86910.0,
+      "pnl_krw": 1267.0,
+      "return_pct": 1.48,
       "kind": "주식일반"
     },
     {
@@ -797,10 +797,10 @@
       "name": "KODEX 2차전지산업",
       "qty": 22,
       "avg_price": 13375.0,
-      "price": 13230.0,
-      "value_krw": 291060.0,
-      "pnl_krw": -3190.0,
-      "return_pct": -1.08,
+      "price": 13225.0,
+      "value_krw": 290950.0,
+      "pnl_krw": -3300.0,
+      "return_pct": -1.12,
       "kind": "주식일반"
     },
     {
