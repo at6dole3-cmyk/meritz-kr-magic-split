@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account_masked": "****6634",
-  "updated_at": "2026-12-17T12:40:01+09:00",
+  "updated_at": "2026-12-17T04:53:10.550Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -9,8 +9,8 @@
   "fees": {
     "buy_pct": 0.00364,
     "sell_pct": 0.00364,
-    "tax_pct": 0.0,
-    "extra_sell_pct": 0.0,
+    "tax_pct": 0,
+    "extra_sell_pct": 0,
     "note": "위탁수수료 0% 이벤트 + 유관기관 제비용 0.00364%. 국내 ETF 는 증권거래세 0%."
   },
   "safety": {
@@ -27,7 +27,7 @@
     "enabled": false,
     "note": "추천 고정값 (200TR 4.0/4.5% · 고배당주 3.0/3.5%)"
   },
-  "price_buffer_pct": 0.0,
+  "price_buffer_pct": 0,
   "notify_events": [
     "buy",
     "sell"
@@ -43,9 +43,9 @@
       "enabled": true,
       "max_step": 5,
       "sizing": "amount",
-      "first_amount_krw": 100000,
-      "step_factor": 1.0,
-      "drop_pct": 4.0,
+      "first_amount_krw": 500000,
+      "step_factor": 1,
+      "drop_pct": 4,
       "target_pct": 4.5,
       "base_mode": "prev",
       "first_entry": {
@@ -64,8 +64,8 @@
       "max_step": 5,
       "sizing": "amount",
       "first_amount_krw": 100000,
-      "step_factor": 1.0,
-      "drop_pct": 3.0,
+      "step_factor": 1,
+      "drop_pct": 3,
       "target_pct": 3.5,
       "base_mode": "prev",
       "first_entry": {
@@ -84,9 +84,9 @@
       "max_step": 1,
       "sizing": "amount",
       "first_amount_krw": 100000,
-      "step_factor": 1.0,
-      "drop_pct": 50.0,
-      "target_pct": 50.0,
+      "step_factor": 1,
+      "drop_pct": 50,
+      "target_pct": 50,
       "base_mode": "prev",
       "first_entry": {
         "mode": "manual",
@@ -104,9 +104,9 @@
       "max_step": 1,
       "sizing": "amount",
       "first_amount_krw": 1000000,
-      "step_factor": 1.0,
-      "drop_pct": 1.0,
-      "target_pct": 1.0,
+      "step_factor": 1,
+      "drop_pct": 1,
+      "target_pct": 1,
       "base_mode": "prev",
       "first_entry": {
         "mode": "price",
@@ -125,8 +125,8 @@
       "sizing": "amount",
       "first_amount_krw": 300000,
       "step_factor": 1,
-      "drop_pct": 7.0,
-      "target_pct": 7.0,
+      "drop_pct": 7,
+      "target_pct": 7,
       "base_mode": "prev",
       "first_entry": {
         "mode": "price",
