@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T09:31:36+09:00",
+  "updated_at": "2026-12-17T09:32:38+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -16,9 +16,9 @@
   "parking_qty": 0,
   "totals": {
     "cost_krw": 552030.0,
-    "value_krw": 543265.0,
-    "pnl_krw": -8765.0,
-    "return_pct": -1.59,
+    "value_krw": 542745.0,
+    "pnl_krw": -9285.0,
+    "return_pct": -1.68,
     "realized_pnl_krw": 0.0,
     "filled_count": 4.0,
     "symbols": 5.0
@@ -27,11 +27,11 @@
     "278530": {
       "symbol": "278530",
       "name": "KODEX 200TR",
-      "price": 28945.0,
+      "price": 28955.0,
       "prev_close": 28420.0,
-      "change_pct": 1.85,
-      "ma20": 28943.5,
-      "rsi14": 55.14,
+      "change_pct": 1.88,
+      "ma20": 28944.0,
+      "rsi14": 55.18,
       "atr_pct": 4.86,
       "tick": 5.0,
       "first_base_price": 29060.0,
@@ -44,7 +44,7 @@
           "qty": 3,
           "cost_krw": 87183.17,
           "target_price": 30370.0,
-          "net_pct": -0.4,
+          "net_pct": -0.37,
           "opened_at": "2026-12-14T09:22:53+09:00",
           "order_id": "67629",
           "source": "auto",
@@ -152,7 +152,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-17T09:31:34+09:00",
+      "last_run_at": "2026-12-17T09:32:36+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -340,7 +340,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-17T09:31:34+09:00",
+      "last_run_at": "2026-12-17T09:32:36+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -379,27 +379,6 @@
         }
       ],
       "alerts": [
-        {
-          "at": "2026-12-17T09:26:52+09:00",
-          "kind": "buy",
-          "step": 1,
-          "price": 1075027,
-          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
-        },
-        {
-          "at": "2026-12-17T09:27:12+09:00",
-          "kind": "buy",
-          "step": 1,
-          "price": 1075030,
-          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
-        },
-        {
-          "at": "2026-12-17T09:27:27+09:00",
-          "kind": "buy",
-          "step": 1,
-          "price": 1075025,
-          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
-        },
         {
           "at": "2026-12-17T09:27:52+09:00",
           "kind": "buy",
@@ -518,9 +497,30 @@
           "step": 1,
           "price": 1075025,
           "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-17T09:32:09+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 1075025,
+          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-17T09:32:20+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 1075025,
+          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-17T09:32:36+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 1075025,
+          "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-17T09:31:34+09:00",
+      "last_run_at": "2026-12-17T09:32:36+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -611,7 +611,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-17T09:31:34+09:00",
+      "last_run_at": "2026-12-17T09:32:36+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -625,12 +625,12 @@
     "305720": {
       "symbol": "305720",
       "name": "KODEX 2차전지산업",
-      "price": 13235.0,
+      "price": 13210.0,
       "prev_close": 13390.0,
-      "change_pct": -1.16,
-      "ma20": 12497.25,
-      "rsi14": 60.09,
-      "atr_pct": 4.47,
+      "change_pct": -1.34,
+      "ma20": 12496.0,
+      "rsi14": 59.76,
+      "atr_pct": 4.48,
       "tick": 5.0,
       "first_base_price": 13375.0,
       "started": true,
@@ -642,7 +642,7 @@
           "qty": 22,
           "cost_krw": 294260.71,
           "target_price": 14315.0,
-          "net_pct": -1.05,
+          "net_pct": -1.24,
           "opened_at": "2026-12-17T09:00:05+09:00",
           "order_id": "38216",
           "source": "auto",
@@ -702,7 +702,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-17T09:31:34+09:00",
+      "last_run_at": "2026-12-17T09:32:36+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -786,10 +786,10 @@
       "name": "KODEX 2차전지산업",
       "qty": 22,
       "avg_price": 13375.0,
-      "price": 13235.0,
-      "value_krw": 291170.0,
-      "pnl_krw": -3080.0,
-      "return_pct": -1.05,
+      "price": 13205.0,
+      "value_krw": 290510.0,
+      "pnl_krw": -3740.0,
+      "return_pct": -1.27,
       "kind": "주식일반"
     },
     {
