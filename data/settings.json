@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account_masked": "****6634",
-  "updated_at": "2026-12-18T08:57:00.000Z",
+  "updated_at": "2026-12-18T12:25:00.000Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -151,14 +151,14 @@
       "sizing": "amount",
       "first_amount_krw": 100000,
       "step_factor": 1,
-      "drop_pct": 3,
+      "drop_pct": 4,
       "target_pct": 3.5,
       "base_mode": "prev",
       "first_entry": {
         "mode": "price",
         "price": 18320
       },
-      "note": "SOL 조선TOP3플러스 — 최종합의 250만 cap(배정 50만·1차 10만×5차) · -3%/+3.5% · 1차 지정가 18,320(눌림만) · 체결 후 재진입은 1차 기준가 -3% 자동",
+      "note": "SOL 조선TOP3플러스 — 2026-12-18 20:00 4-AI 최종 합의: 배정 50만(1차 10만×5차) · −4%·+3.5%(3→4% 조정) · 1차 지정가 18,320(눌림만) · 전 차수 청산 뒤 리셋 → 설정 지정가 18,320 재대기",
       "stop_after_clear": false
     },
     {
@@ -172,14 +172,14 @@
       "sizing": "amount",
       "first_amount_krw": 50000,
       "step_factor": 1,
-      "drop_pct": 3,
+      "drop_pct": 4,
       "target_pct": 3.5,
       "base_mode": "prev",
       "first_entry": {
         "mode": "manual",
         "price": null
       },
-      "note": "PLUS K방산 — 2026-12-18 3-AI 최종 합의(250만 cap·버핏식 가치 ETF 부분 편입): 배정 25만(1차 5만×5차)으로 축소 · -3%/+3.5% · 0주, first_entry manual 유지 · 1차는 15:00 점검 후 전환 판단",
+      "note": "PLUS K방산 — 2026-12-18 20:00 4-AI 최종 합의: 배정 25만(1차 5만×5차) · −4%·+3.5%(3→4% 조정) · 0주, first_entry manual 유지 · 전 차수 청산 뒤 사이클 리셋(first_entry=manual 이므로 자동 재진입 없음)",
       "stop_after_clear": false
     },
     {
@@ -200,7 +200,7 @@
         "mode": "price",
         "price": 18300
       },
-      "note": "TIGER 지주회사 — 2026-12-18 3-AI 최종 합의 버핏식 가치 ETF 부분 편입(250만 cap): 배정 25만(1차 5만×5차) · -4%/+5% · PBR 0.55·PER 3.33·거래대금 89.1억 · 1차 지정가 18,300원(-2.0%) · 체결 후 1차 기준가 -4% 자동 재진입",
+      "note": "TIGER 지주회사 — 2026-12-18 4-AI 최종 확인(250만 cap): 배정 25만(1차 5만×5차) · −4%·+5% · PBR 0.55·PER 3.33·거래대금 89.1억 · 1차 지정가 18,300원(−2.0%) · 전 차수 청산 뒤 리셋 → 설정 지정가 18,300 재대기",
       "stop_after_clear": false,
       "time_stop_sessions": null,
       "hard_stop_pct": null
@@ -214,5 +214,15 @@
     "min_idle_cash_krw": 1000000,
     "buffer_cash_krw": 1000000,
     "reserve_planned": false
+  },
+  "reentry": {
+    "reset_after_clear": true,
+    "market_gate": {
+      "enabled": true,
+      "symbol": "069500",
+      "market": "KOSPI",
+      "ma_days": 60
+    },
+    "note": "2026-12-18 20:00 4-AI 최종 합의 — 전 차수 익절 뒤 first_base_price·started 리셋(새 사이클). first_entry=market 종목은 KODEX 200(069500) 종가가 60일선 이상일 때만 시장가 재진입, price 종목(466920 18,320·307520 18,300)은 설정 지정가 재대기, manual(449450)은 알림만."
   }
 }
