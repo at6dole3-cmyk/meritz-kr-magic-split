@@ -1,6 +1,6 @@
 <!-- magic-split-shared template v3 · 2026-12-14 (동기화 검증 라운드) -->
 <!doctype html>
-<!-- magic-split-shared:sha=6942192762 app=meritz-kr -->
+<!-- magic-split-shared:sha=00c4d3024a app=meritz-kr -->
 <html lang="ko" data-wide>
 <head>
 <meta charset="utf-8">
@@ -1913,7 +1913,7 @@
     renderQtyWarnings(pos, symCfgs);
     var extHoldings = [];
 
-    var managedCost = 0, managedVal = 0, managedPnl = 0;
+    var managedCost = 0, managedVal = 0, managedPnl = 0, totalSellFee = 0;
     symCfgs.forEach(function (c) {
       var s = symMap[c.symbol] || { price: 0, steps: [] };
       var filled = (s.steps || []).filter(function (x) { return x.status === "filled"; });
@@ -1923,6 +1923,7 @@
       var sellFee = Math.floor(sVal * symFeePct(c));
       managedCost += sCost;
       managedVal += sVal;
+      totalSellFee += sellFee;
       if (qty > 0 && s.price) managedPnl += (sVal - sCost - sellFee);
     });
     var totBalCost = managedCost;
@@ -1931,7 +1932,7 @@
     var totBalRet = totBalCost > 0 ? (totBalPnl / totBalCost * 100) : 0;
 
     document.getElementById("bCash").textContent = fUsd(cash);
-    document.getElementById("bCap").textContent = fUsd(cash + totBalVal);
+    document.getElementById("bCap").textContent = fUsd(cash + totBalVal - totalSellFee);   // 추정자산 = 예수금 + 평가금액 - 매도 수수료·거래세(전 종목)
     renderOpenOrders(pos, cashOrderable, settlePending);
     document.getElementById("bCost").textContent = fUsd(totBalCost);
     document.getElementById("bVal").textContent = fUsd(totBalVal);
