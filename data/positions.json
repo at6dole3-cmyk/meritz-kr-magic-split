@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T13:50:01+09:00",
+  "updated_at": "2026-12-18T13:51:15+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -17,8 +17,8 @@
   "parking_qty": 0,
   "totals": {
     "cost_krw": 552030.0,
-    "value_krw": 546425.0,
-    "pnl_krw": -5605.0,
+    "value_krw": 546385.0,
+    "pnl_krw": -5645.0,
     "return_pct": -1.02,
     "realized_pnl_krw": 3789.0,
     "filled_count": 4.0,
@@ -153,7 +153,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-18T13:49:59+09:00",
+      "last_run_at": "2026-12-18T13:51:13+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -169,11 +169,11 @@
     "161510": {
       "symbol": "161510",
       "name": "PLUS 고배당주",
-      "price": 20950.0,
+      "price": 20945.0,
       "prev_close": 20760.0,
-      "change_pct": 0.92,
-      "ma20": 21401.65,
-      "rsi14": 42.3,
+      "change_pct": 0.89,
+      "ma20": 21401.4,
+      "rsi14": 42.22,
       "atr_pct": 2.45,
       "tick": 5.0,
       "first_base_price": 21665.0,
@@ -186,7 +186,7 @@
           "qty": 4,
           "cost_krw": 86663.15,
           "target_price": 22425.0,
-          "net_pct": -3.31,
+          "net_pct": -3.33,
           "opened_at": "2026-12-14T09:22:53+09:00",
           "order_id": "67683",
           "source": "auto",
@@ -199,7 +199,7 @@
           "qty": 4,
           "cost_krw": 83923.05,
           "target_price": 21720.0,
-          "net_pct": -0.15,
+          "net_pct": -0.17,
           "opened_at": "2026-12-15T10:26:16+09:00",
           "order_id": "119513",
           "source": "auto",
@@ -343,7 +343,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-18T13:49:59+09:00",
+      "last_run_at": "2026-12-18T13:51:13+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -359,10 +359,10 @@
     "459580": {
       "symbol": "459580",
       "name": "KODEX CD금리액티브(합성)",
-      "price": 1075132.0,
+      "price": 1075135.0,
       "prev_close": 1075030.0,
       "change_pct": 0.01,
-      "ma20": 1073731.0,
+      "ma20": 1073731.15,
       "rsi14": 100.0,
       "atr_pct": 0.01,
       "tick": 5.0,
@@ -525,7 +525,7 @@
           "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-18T13:49:59+09:00",
+      "last_run_at": "2026-12-18T13:51:13+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -618,7 +618,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T13:49:59+09:00",
+      "last_run_at": "2026-12-18T13:51:13+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -711,7 +711,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T13:49:59+09:00",
+      "last_run_at": "2026-12-18T13:51:13+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -775,10 +775,10 @@
       "name": "PLUS 고배당주",
       "qty": 8,
       "avg_price": 21323.0,
-      "price": 20950.0,
-      "value_krw": 167600.0,
-      "pnl_krw": -2980.0,
-      "return_pct": -1.75,
+      "price": 20945.0,
+      "value_krw": 167560.0,
+      "pnl_krw": -3020.0,
+      "return_pct": -1.77,
       "kind": "주식일반"
     },
     {
@@ -797,10 +797,10 @@
       "name": "KODEX 2차전지산업",
       "qty": 22,
       "avg_price": 13375.0,
-      "price": 13250.0,
-      "value_krw": 291500.0,
-      "pnl_krw": -2750.0,
-      "return_pct": -0.93,
+      "price": 13255.0,
+      "value_krw": 291610.0,
+      "pnl_krw": -2640.0,
+      "return_pct": -0.9,
       "kind": "주식일반"
     },
     {
