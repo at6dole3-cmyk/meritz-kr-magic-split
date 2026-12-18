@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account_masked": "****6634",
-  "updated_at": "2026-12-18T05:57:03.561Z",
+  "updated_at": "2026-12-18T06:11:30.000Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -136,6 +136,26 @@
       "stop_after_clear": true,
       "time_stop_sessions": null,
       "hard_stop_pct": null
+    },
+    {
+      "symbol": "091170",
+      "name": "KODEX 은행",
+      "market": "KOSPI",
+      "tick": "etf",
+      "auto": true,
+      "enabled": true,
+      "max_step": 5,
+      "sizing": "amount",
+      "first_amount_krw": 200000,
+      "step_factor": 1,
+      "drop_pct": 3,
+      "target_pct": 3.5,
+      "base_mode": "prev",
+      "first_entry": {
+        "mode": "market",
+        "price": null
+      },
+      "note": "국내 주식형(비과세) · 5-AI 검증 1위 추천 — -3%/+3.5%/5차(총 100만 원, 1차 20만 원 상시 회전)"
     }
   ],
   "cash_parking": {
