@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account_masked": "****6634",
-  "updated_at": "2026-12-18T14:44:00+09:00",
+  "updated_at": "2026-12-18T05:57:03.561Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -125,8 +125,8 @@
       "sizing": "amount",
       "first_amount_krw": 300000,
       "step_factor": 1,
-      "drop_pct": 7,
-      "target_pct": 0.1,
+      "drop_pct": 5,
+      "target_pct": 5,
       "base_mode": "prev",
       "first_entry": {
         "mode": "manual",
