@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account_masked": "****6634",
-  "updated_at": "2026-12-18T06:11:30.000Z",
+  "updated_at": "2026-12-18T07:15:00.000Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -14,7 +14,7 @@
     "note": "위탁수수료 0% 이벤트 + 유관기관 제비용 0.00364%. 국내 ETF 는 증권거래세 0%."
   },
   "safety": {
-    "max_capital_krw": 10000000,
+    "max_capital_krw": 5000000,
     "simulated_cash_krw": 0,
     "max_orders_per_run": 10,
     "min_order_krw": 10000,
@@ -43,7 +43,7 @@
       "enabled": true,
       "max_step": 5,
       "sizing": "amount",
-      "first_amount_krw": 500000,
+      "first_amount_krw": 100000,
       "step_factor": 1,
       "drop_pct": 4,
       "target_pct": 4.5,
@@ -52,7 +52,7 @@
         "mode": "manual",
         "price": null
       },
-      "note": "국내 대표지수(코스피200) TR ETF — 분배금 재투자"
+      "note": "KODEX 200TR — 500만 포트폴리오(최대 50만·10만×5차) · -4%/+4.5% · 1차 3주(29,060) 체결 · 2차 27,890"
     },
     {
       "symbol": "161510",
@@ -72,11 +72,11 @@
         "mode": "manual",
         "price": null
       },
-      "note": "고배당 방어형 — 배당수익 + 차수 익절"
+      "note": "PLUS 고배당주 — 500만 포트폴리오(최대 50만·10만×5차) · -3%/+3.5% · 2차까지 체결 · 3차 20,350"
     },
     {
-      "symbol": "459580",
-      "name": "KODEX CD금리액티브(합성)",
+      "symbol": "488770",
+      "name": "KODEX 머니마켓액티브",
       "market": "KOSPI",
       "tick": "etf",
       "auto": false,
@@ -92,27 +92,7 @@
         "mode": "manual",
         "price": null
       },
-      "note": "원화 파킹 전용 — 유휴 원화 자동 매수, 매수 자금 부족 시 강제 매도"
-    },
-    {
-      "symbol": "0227D0",
-      "name": "우리투자제1호스팩",
-      "market": "KOSDAQ",
-      "tick": "stock",
-      "auto": true,
-      "enabled": true,
-      "max_step": 1,
-      "sizing": "amount",
-      "first_amount_krw": 1000000,
-      "step_factor": 1,
-      "drop_pct": 1,
-      "target_pct": 1,
-      "base_mode": "prev",
-      "first_entry": {
-        "mode": "price",
-        "price": 1850
-      },
-      "note": "1,850원 이하 100만 원 1회만 매수 (타 계획 무변경)"
+      "note": "원화 파킹 전용(1주 10만원대·연 ~3.8%) — 유휴 원화 자동 매수, 매수 자금 부족 시 강제 매도"
     },
     {
       "symbol": "305720",
@@ -123,17 +103,17 @@
       "enabled": true,
       "max_step": 5,
       "sizing": "amount",
-      "first_amount_krw": 300000,
+      "first_amount_krw": 200000,
       "step_factor": 1,
-      "drop_pct": 5,
+      "drop_pct": 7,
       "target_pct": 5,
       "base_mode": "prev",
       "first_entry": {
         "mode": "manual",
         "price": null
       },
-      "note": "1차 22주(13,375원) 본전(13,390원 부근) 매도 후 자동 종료 · -7% 5차 물타기 유지 · 시간청산 없음",
-      "stop_after_clear": true,
+      "note": "최대한 살리기(상시 회전) — 1차 22주(13,375) · -7%/+5% 5차(2~5차 각 20만·최대 약 109만) · stop_after_clear 해제 · 2차 트리거 12,435",
+      "stop_after_clear": false,
       "time_stop_sessions": null,
       "hard_stop_pct": null
     },
@@ -155,15 +135,56 @@
         "mode": "market",
         "price": null
       },
-      "note": "국내 주식형(비과세) · 5-AI 검증 1위 추천 — -3%/+3.5%/5차(총 100만 원, 1차 20만 원 상시 회전)"
+      "note": "국내 주식형(비과세) · 5-AI 검증 1위 — -3%/+3.5%/5차(최대 100만, 1차 20만 상시 회전) · 1차 15주(13,305) 체결 · 2차 12,910"
+    },
+    {
+      "symbol": "466920",
+      "name": "SOL 조선TOP3플러스",
+      "market": "KOSPI",
+      "tick": "etf",
+      "auto": true,
+      "enabled": true,
+      "max_step": 5,
+      "sizing": "amount",
+      "first_amount_krw": 150000,
+      "step_factor": 1,
+      "drop_pct": 3,
+      "target_pct": 3.5,
+      "base_mode": "prev",
+      "first_entry": {
+        "mode": "price",
+        "price": 18320
+      },
+      "note": "5-AI 신규 — -3%/+3.5%/5차(최대 75만) · 20일선(17,963)+2% 18,320원 눌림 지정가 진입"
+    },
+    {
+      "symbol": "449450",
+      "name": "PLUS K방산",
+      "market": "KOSPI",
+      "tick": "etf",
+      "auto": true,
+      "enabled": true,
+      "max_step": 5,
+      "sizing": "amount",
+      "first_amount_krw": 150000,
+      "step_factor": 1,
+      "drop_pct": 3,
+      "target_pct": 3.5,
+      "base_mode": "prev",
+      "first_entry": {
+        "mode": "manual",
+        "price": null
+      },
+      "note": "5-AI 신규 — -3%/+3.5%/5차(최대 75만) · 15:00 추천 알림 후 그날 흐름 확인해 수동 진입(manual)"
     }
   ],
   "cash_parking": {
     "enabled": true,
-    "symbol": "459580",
+    "symbol": "488770",
     "market": "KOSPI",
     "tick": "etf",
-    "min_idle_cash_krw": 1500000,
-    "buffer_cash_krw": 1000000
+    "min_idle_cash_krw": 1000000,
+    "buffer_cash_krw": 1000000,
+    "reserve_planned": false
   }
 }
