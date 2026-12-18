@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account_masked": "****6634",
-  "updated_at": "2026-12-17T15:21:00+09:00",
+  "updated_at": "2026-12-18T14:43:00+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -126,13 +126,13 @@
       "first_amount_krw": 300000,
       "step_factor": 1,
       "drop_pct": 7,
-      "target_pct": 7,
+      "target_pct": 0.1,
       "base_mode": "prev",
       "first_entry": {
-        "mode": "price",
-        "price": 13390
+        "mode": "manual",
+        "price": null
       },
-      "note": "모의 8호 추천 종목 — 총 150만 원(1차 20% 30만 원×5차) · -7%/+7% · 1차는 13,390원(어제 종가) 이하에서만 진입. 시간청산 63거래일(1차 매수일=1거래일, 당일 15:10 이후 전량) · 보유가 0주가 되면 재진입 없이 종료(stop_after_clear)",
+      "note": "1차 22주(13,375원) 본전(13,390원 부근) 매도 후 자동 종료 · -7% 5차 물타기 유지",
       "stop_after_clear": true,
       "time_stop_sessions": 63,
       "hard_stop_pct": null
