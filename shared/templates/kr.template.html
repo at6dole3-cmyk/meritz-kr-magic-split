@@ -133,6 +133,7 @@
   td.step-cell { text-align: center !important; min-width: 52px; font-weight: 700; }
   td.step-cell.filled { background: var(--red-soft) !important; }
   td.step-cell.empty { color: #d1d5db; }
+  td.step-cell .step-sub { font-size: 9.5px; font-weight: 700; color: var(--muted); line-height: 1.1; margin-top: 1px; }
 
   /* ── 자동 매매 내역 고정 6열 표 ── */
   table.auto-log-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 11px; background: #fff; }
@@ -1852,6 +1853,34 @@
     if (!(entry > 0) || !(qty > 0) || !(now > 0)) return 0;
     return (now * (1 - symFeePct(c)) - entry * (1 + symBuyPct(c) / 100)) * qty;
   }
+  // 수수료 포함 매수 원가(원) — 엔진 fees.buy_cost 와 같은 식.
+  //  저장된 cost_krw(키움 앱 시드처럼 수수료가 빠진 값)에 기대지 않고 매수가×수수료로 계산한다.
+  function symCostKrw(c, st) {
+    var entry = Number((st && st.entry_price) || 0), qty = Number((st && st.qty) || 0);
+    if (entry > 0 && qty > 0) return entry * (1 + symBuyPct(c) / 100) * qty;
+    return Number((st && (st.cost_krw != null ? st.cost_krw : st.cost_usd)) || 0);
+  }
+  // 목표가로 팔았을 때 수수료·세금 차감 후 실수령 순수익률(%) — 엔진 net_return_pct 와 같은 식
+  function symTargetNetPct(c, entry, targetPrice) {
+    entry = Number(entry || 0); targetPrice = Number(targetPrice || 0);
+    if (!(entry > 0) || !(targetPrice > 0)) return 0;
+    return ((targetPrice * (1 - symFeePct(c))) / (entry * (1 + symBuyPct(c) / 100)) - 1) * 100;
+  }
+  // 수수료·거래세 차감 후 순수익 netPct%가 남는 매도 목표가 — 엔진 step_target 과 같은 식(호가 위로 올림)
+  function krTickSize(price, kind) {
+    if (kind !== "stock") return 5;    // 국내 ETF 호가 5원
+    var p = Number(price || 0);
+    if (p < 2000) return 1; if (p < 5000) return 5; if (p < 20000) return 10;
+    if (p < 50000) return 50; if (p < 200000) return 100; if (p < 500000) return 500;
+    return 1000;
+  }
+  function symTargetPrice(c, entry, netPct, tick) {
+    entry = Number(entry || 0); netPct = Number(netPct || 0);
+    if (!(entry > 0)) return 0;
+    var raw = entry * (1 + symBuyPct(c) / 100) * (1 + netPct / 100) / (1 - symFeePct(c));
+    var step = krTickSize(raw, tick);
+    return Math.max(step, Math.ceil(Math.round(raw * 1e6) / 1e6 / step - 1e-9) * step);
+  }
 
   function renderAll() {
     var cfg = data.settings || { symbols: [], fees: {}, safety: {}, mode: {} };
@@ -1909,7 +1938,7 @@
       var s = symMap[c.symbol] || { price: 0, steps: [] };
       var filled = (s.steps || []).filter(function (x) { return x.status === "filled"; });
       var qty = filled.reduce(function (a, b) { return a + (b.qty || 0); }, 0);
-      var sCost = filled.reduce(function (a, b) { return a + (b.cost_krw != null ? b.cost_krw : (b.cost_usd || 0)); }, 0);
+      var sCost = filled.reduce(function (a, b) { return a + symCostKrw(c, b); }, 0);
       var sVal = (s.price && qty) ? (s.price * qty) : 0;
       var sellFee = Math.floor(sVal * symFeePct(c));
       managedCost += sCost;
@@ -1947,7 +1976,7 @@
       var s = symMap[c.symbol] || { price: 0, change_pct: 0, steps: [] };
       var filled = (s.steps || []).filter(function (x) { return x.status === "filled"; });
       var qty = filled.reduce(function (a, b) { return a + (b.qty || 0); }, 0);
-      var sCost = filled.reduce(function (a, b) { return a + (b.cost_krw != null ? b.cost_krw : (b.cost_usd || 0)); }, 0);
+      var sCost = filled.reduce(function (a, b) { return a + symCostKrw(c, b); }, 0);
       var avg = qty > 0 ? (sCost / qty) : 0;
       var sVal = (s.price && qty) ? (s.price * qty) : 0;
       var sellFee = Math.floor(sVal * symFeePct(c));
@@ -2001,7 +2030,18 @@
           var cellVal = state.metric === "target" ? Math.round(Number(st.target_price || 0)).toLocaleString("ko-KR")
             : state.metric === "pnl" ? Math.round(symNetPnl(c, st.entry_price, st.qty, s.price)).toLocaleString("ko-KR")
             : symNetRetPct(c, st.entry_price, s.price).toFixed(2);
-          row += '<td class="step-cell filled ' + (state.metric === "target" ? "" : signCls(Number(String(cellVal).replace(/,/g, "")))) + '">' + cellVal + '</td>';
+          // 목표가 칸에는 그 가격에서 수수료·거래세를 빼고 남는 순수익률을 함께 보여 준다
+          var cellSub = "", cellTitle = "";
+          if (state.metric === "target" && Number(st.target_price || 0) > 0) {
+            var tNet = symTargetNetPct(c, st.entry_price, st.target_price);
+            cellSub = '<div class="step-sub">' + (tNet >= 0 ? "+" : "") + tNet.toFixed(2) + '%</div>';
+            cellTitle = ' title="목표가 ' + cellVal + ' — 수수료·거래세 차감 후 실수령 순 ' + (tNet >= 0 ? "+" : "") + tNet.toFixed(2) + '%"';
+          } else if (state.metric === "pct") {
+            cellTitle = ' title="수수료·거래세 차감 후 실수령 수익률(%)"';
+          } else if (state.metric === "pnl") {
+            cellTitle = ' title="수수료·거래세 차감 후 실수령 평가손익"';
+          }
+          row += '<td class="step-cell filled ' + (state.metric === "target" ? "" : signCls(Number(String(cellVal).replace(/,/g, "")))) + '"' + cellTitle + '>' + cellVal + cellSub + '</td>';
         } else row += '<td class="step-cell empty">-</td>';
       }
       return row + '</tr>';
@@ -2099,7 +2139,7 @@
 
     var cSym = ((data.settings && data.settings.symbols) || []).filter(function (x) { return x.symbol === sym; })[0] || {};
     var filled = (s.steps || []).filter(function (x) { return x.status === "filled"; });
-    var cost = filled.reduce(function (a, b) { return a + (b.cost_krw != null ? b.cost_krw : (b.cost_usd || 0)); }, 0);
+    var cost = filled.reduce(function (a, b) { return a + symCostKrw(cSym, b); }, 0);
     var qty = filled.reduce(function (a, b) { return a + (b.qty || 0); }, 0);
     var val = qty * (s.price || 0);
     var pnl = val - cost - Math.floor(val * symFeePct(cSym));   // 매도 수수료·거래세 차감한 실수령
