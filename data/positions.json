@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T20:58:01+09:00",
+  "updated_at": "2026-12-18T21:03:23+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -153,7 +153,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-18T20:57:59+09:00",
+      "last_run_at": "2026-12-18T21:03:20+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -344,7 +344,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-18T20:57:59+09:00",
+      "last_run_at": "2026-12-18T21:03:20+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -715,7 +715,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T20:57:59+09:00",
+      "last_run_at": "2026-12-18T21:03:20+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -809,7 +809,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T20:57:59+09:00",
+      "last_run_at": "2026-12-18T21:03:20+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -903,7 +903,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T20:57:59+09:00",
+      "last_run_at": "2026-12-18T21:03:20+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -997,7 +997,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T20:57:59+09:00",
+      "last_run_at": "2026-12-18T21:03:20+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1039,7 +1039,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T20:57:59+09:00",
+      "last_run_at": "2026-12-18T21:03:20+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1133,7 +1133,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T20:57:59+09:00",
+      "last_run_at": "2026-12-18T21:03:20+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
