@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:13:36+09:00",
+  "updated_at": "2026-12-18T15:14:44+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -16,23 +16,23 @@
   "open_orders_error": "",
   "parking_qty": 0,
   "totals": {
-    "cost_krw": 552030.0,
-    "value_krw": 542550.0,
-    "pnl_krw": -9480.0,
-    "return_pct": -1.72,
+    "cost_krw": 751612.0,
+    "value_krw": 742103.0,
+    "pnl_krw": -9509.0,
+    "return_pct": -1.27,
     "realized_pnl_krw": 3789.0,
-    "filled_count": 4.0,
-    "symbols": 5.0
+    "filled_count": 5.0,
+    "symbols": 6.0
   },
   "symbols": {
     "278530": {
       "symbol": "278530",
       "name": "KODEX 200TR",
-      "price": 28900.0,
+      "price": 28895.0,
       "prev_close": 29080.0,
-      "change_pct": -0.62,
-      "ma20": 29010.5,
-      "rsi14": 46.2,
+      "change_pct": -0.64,
+      "ma20": 29010.25,
+      "rsi14": 46.17,
       "atr_pct": 4.62,
       "tick": 5.0,
       "first_base_price": 29060.0,
@@ -45,7 +45,7 @@
           "qty": 3,
           "cost_krw": 87183.17,
           "target_price": 30370.0,
-          "net_pct": -0.56,
+          "net_pct": -0.58,
           "opened_at": "2026-12-14T09:22:53+09:00",
           "order_id": "67629",
           "source": "auto",
@@ -153,7 +153,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-18T15:13:34+09:00",
+      "last_run_at": "2026-12-18T15:14:35+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -343,7 +343,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-18T15:13:34+09:00",
+      "last_run_at": "2026-12-18T15:14:35+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -525,7 +525,7 @@
           "text": "459580 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-18T15:13:34+09:00",
+      "last_run_at": "2026-12-18T15:14:35+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -618,7 +618,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T15:13:34+09:00",
+      "last_run_at": "2026-12-18T15:14:35+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -711,7 +711,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T15:13:34+09:00",
+      "last_run_at": "2026-12-18T15:14:35+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -722,6 +722,99 @@
       "cycle_done": false,
       "cycle_done_at": "",
       "first_entry_date": "2026-12-17",
+      "exit_notice_on": ""
+    },
+    "091170": {
+      "symbol": "091170",
+      "name": "KODEX 은행",
+      "price": 13305.0,
+      "prev_close": 13225.0,
+      "change_pct": 0.6,
+      "ma20": 14108.85,
+      "rsi14": 36.98,
+      "atr_pct": 3.53,
+      "tick": 5.0,
+      "first_base_price": 13305.0,
+      "started": true,
+      "steps": [
+        {
+          "step": 1,
+          "status": "filled",
+          "entry_price": 13305.0,
+          "qty": 15,
+          "cost_krw": 199582.26,
+          "target_price": 13775.0,
+          "net_pct": -0.01,
+          "opened_at": "2026-12-18T15:14:35+09:00",
+          "order_id": "255252",
+          "source": "auto",
+          "simulated": false
+        },
+        {
+          "step": 2,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 3,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 4,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        },
+        {
+          "step": 5,
+          "status": "empty",
+          "entry_price": 0.0,
+          "qty": 0,
+          "cost_krw": 0.0,
+          "target_price": 0.0,
+          "net_pct": 0.0,
+          "opened_at": "",
+          "order_id": "",
+          "source": "",
+          "simulated": false
+        }
+      ],
+      "alerts": [],
+      "last_run_at": "2026-12-18T15:14:35+09:00",
+      "auto": true,
+      "manual_lock": false,
+      "manual_lock_reason": "",
+      "manual_lock_at": "",
+      "qty_mismatch_warning": "",
+      "broker_qty": 0,
+      "expected_qty": 0,
+      "cycle_done": false,
+      "cycle_done_at": "",
+      "first_entry_date": "",
       "exit_notice_on": ""
     }
   },
@@ -797,10 +890,10 @@
       "name": "KODEX 2차전지산업",
       "qty": 22,
       "avg_price": 13375.0,
-      "price": 13145.0,
-      "value_krw": 289190.0,
-      "pnl_krw": -5060.0,
-      "return_pct": -1.72,
+      "price": 13150.0,
+      "value_krw": 289300.0,
+      "pnl_krw": -4950.0,
+      "return_pct": -1.68,
       "kind": "주식일반"
     },
     {
@@ -817,6 +910,25 @@
   ],
   "warnings": [],
   "history": [
+    {
+      "id": "20261218151435-091170-1-BUY-9",
+      "at": "2026-12-18T15:14:35+09:00",
+      "symbol": "091170",
+      "name": "KODEX 은행",
+      "step": 1,
+      "side": "BUY",
+      "qty": 15,
+      "price": 13305,
+      "fee_krw": 7,
+      "realized_pnl_krw": null,
+      "status": "submitted",
+      "mode": "REAL",
+      "source": "auto",
+      "order_id": "255252",
+      "note": "1차 시장 진입",
+      "dry_run": false,
+      "notified": true
+    },
     {
       "id": "20261217090032-278530-2-SELL-8",
       "at": "2026-12-17T09:00:32+09:00",
