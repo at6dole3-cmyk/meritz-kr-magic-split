@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T20:26:10+09:00",
+  "updated_at": "2026-12-18T20:31:27+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -153,7 +153,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-18T20:26:08+09:00",
+      "last_run_at": "2026-12-18T20:31:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -164,7 +164,8 @@
       "cycle_done": false,
       "cycle_done_at": "",
       "first_entry_date": "",
-      "exit_notice_on": ""
+      "exit_notice_on": "",
+      "reentry_armed": false
     },
     "161510": {
       "symbol": "161510",
@@ -343,7 +344,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-18T20:26:08+09:00",
+      "last_run_at": "2026-12-18T20:31:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -354,7 +355,8 @@
       "cycle_done": false,
       "cycle_done_at": "",
       "first_entry_date": "",
-      "exit_notice_on": ""
+      "exit_notice_on": "",
+      "reentry_armed": false
     },
     "459580": {
       "symbol": "459580",
@@ -536,7 +538,8 @@
       "cycle_done": false,
       "cycle_done_at": "",
       "first_entry_date": "",
-      "exit_notice_on": ""
+      "exit_notice_on": "",
+      "reentry_armed": false
     },
     "0227D0": {
       "symbol": "0227D0",
@@ -629,7 +632,8 @@
       "cycle_done": false,
       "cycle_done_at": "",
       "first_entry_date": "",
-      "exit_notice_on": ""
+      "exit_notice_on": "",
+      "reentry_armed": false
     },
     "305720": {
       "symbol": "305720",
@@ -711,7 +715,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T20:26:08+09:00",
+      "last_run_at": "2026-12-18T20:31:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -722,7 +726,8 @@
       "cycle_done": false,
       "cycle_done_at": "",
       "first_entry_date": "2026-12-17",
-      "exit_notice_on": ""
+      "exit_notice_on": "",
+      "reentry_armed": false
     },
     "091170": {
       "symbol": "091170",
@@ -804,7 +809,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T20:26:08+09:00",
+      "last_run_at": "2026-12-18T20:31:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -815,7 +820,8 @@
       "cycle_done": false,
       "cycle_done_at": "",
       "first_entry_date": "",
-      "exit_notice_on": ""
+      "exit_notice_on": "",
+      "reentry_armed": false
     },
     "466920": {
       "symbol": "466920",
@@ -897,7 +903,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T20:26:08+09:00",
+      "last_run_at": "2026-12-18T20:31:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -908,7 +914,8 @@
       "cycle_done": false,
       "cycle_done_at": "",
       "first_entry_date": "",
-      "exit_notice_on": ""
+      "exit_notice_on": "",
+      "reentry_armed": false
     },
     "449450": {
       "symbol": "449450",
@@ -990,7 +997,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T20:26:08+09:00",
+      "last_run_at": "2026-12-18T20:31:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1001,7 +1008,8 @@
       "cycle_done": false,
       "cycle_done_at": "",
       "first_entry_date": "",
-      "exit_notice_on": ""
+      "exit_notice_on": "",
+      "reentry_armed": false
     },
     "488770": {
       "symbol": "488770",
@@ -1031,7 +1039,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T20:26:08+09:00",
+      "last_run_at": "2026-12-18T20:31:25+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1042,7 +1050,8 @@
       "cycle_done": false,
       "cycle_done_at": "",
       "first_entry_date": "",
-      "exit_notice_on": ""
+      "exit_notice_on": "",
+      "reentry_armed": false
     },
     "307520": {
       "symbol": "307520",
@@ -1124,7 +1133,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-18T20:26:08+09:00",
+      "last_run_at": "2026-12-18T20:31:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1135,7 +1144,8 @@
       "cycle_done": false,
       "cycle_done_at": "",
       "first_entry_date": "",
-      "exit_notice_on": ""
+      "exit_notice_on": "",
+      "reentry_armed": false
     }
   },
   "account_holdings": [
