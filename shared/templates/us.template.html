@@ -2130,6 +2130,7 @@
     if (!box) return;
     var q = qldSummary();
     if (!q) { box.hidden = true; return; }
+    box.hidden = false;
     var sym = q.symbol || "QLD", sig = q.signal_symbol || "QQQ";
     var qty = Number(q.qld_qty || 0);
     var px = Number(q.price || 0), avg = Number(q.avg_price || 0);
