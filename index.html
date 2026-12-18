@@ -1,6 +1,6 @@
 <!-- magic-split-shared template v3 · 2026-12-14 (동기화 검증 라운드) -->
 <!doctype html>
-<!-- magic-split-shared:sha=db21ebbc20 app=meritz-kr -->
+<!-- magic-split-shared:sha=6942192762 app=meritz-kr -->
 <html lang="ko" data-wide>
 <head>
 <meta charset="utf-8">
@@ -1837,6 +1837,31 @@
     };
   }
 
+  // ── 수수료율(%) — 설정 fees + 종목별 override. 엔진(fees.py)과 같은 식 ──────────
+  //  매수 원가 = 매수가 × (1 + 매수수수료)
+  //  매도 실수령 = 매도가 × (1 - 매도수수료 - 거래세 - 기타)
+  function symBuyPct(c) {   // 매수 수수료율(퍼센트 단위, 0.015 = 0.015%)
+    var f = (data.settings && data.settings.fees) || {};
+    return (c && c.buy_fee_pct != null) ? Number(c.buy_fee_pct) : Number(f.buy_pct != null ? f.buy_pct : (f.buy_fee_pct || 0));
+  }
+  function symFeePct(c) {   // 매도 때 차감되는 비율(소수) — (거래세 + 매도 수수료 + 기타) / 100
+    var f = (data.settings && data.settings.fees) || {};
+    var tp = (c && c.tax_pct != null) ? Number(c.tax_pct) : ((c && c.tick === "stock") ? 0.20 : Number(f.tax_pct || 0));
+    var sf = (c && c.sell_fee_pct != null) ? Number(c.sell_fee_pct) : Number(f.sell_pct != null ? f.sell_pct : (f.sell_fee_pct || 0));
+    var ex = Number(f.extra_sell_pct || 0);
+    return (tp + sf + ex) / 100;
+  }
+  function symNetRetPct(c, entry, now) {   // 수수료 뺀 실수령 수익률(%)
+    entry = Number(entry || 0); now = Number(now || 0);
+    if (!(entry > 0) || !(now > 0)) return 0;
+    return ((now * (1 - symFeePct(c))) / (entry * (1 + symBuyPct(c) / 100)) - 1) * 100;
+  }
+  function symNetPnl(c, entry, qty, now) { // 수수료 뺀 실수령 평가손익(원)
+    entry = Number(entry || 0); qty = Number(qty || 0); now = Number(now || 0);
+    if (!(entry > 0) || !(qty > 0) || !(now > 0)) return 0;
+    return (now * (1 - symFeePct(c)) - entry * (1 + symBuyPct(c) / 100)) * qty;
+  }
+
   function renderAll() {
     var cfg = data.settings || { symbols: [], fees: {}, safety: {}, mode: {} };
     var pos = data.positions || { symbols: {}, totals: {}, history: [] };
@@ -1889,11 +1914,6 @@
     var extHoldings = [];
 
     var managedCost = 0, managedVal = 0, managedPnl = 0;
-    function symFeePct(c) {
-      var f = cfg.fees || {};
-      var tp = c.tax_pct != null ? Number(c.tax_pct) : (c.tick === "stock" ? 0.20 : Number(f.tax_pct || 0));
-      return tp / 100;
-    }
     symCfgs.forEach(function (c) {
       var s = symMap[c.symbol] || { price: 0, steps: [] };
       var filled = (s.steps || []).filter(function (x) { return x.status === "filled"; });
@@ -1987,8 +2007,8 @@
         if (k >= (c.max_step || 5)) row += '<td class="step-cell empty"></td>';
         else if (st && st.status === "filled") {
           var cellVal = state.metric === "target" ? Math.round(Number(st.target_price || 0)).toLocaleString("ko-KR")
-            : state.metric === "pnl" ? Math.round((s.price - st.entry_price) * st.qty).toLocaleString("ko-KR")
-            : Number(st.net_pct || 0).toFixed(2);
+            : state.metric === "pnl" ? Math.round(symNetPnl(c, st.entry_price, st.qty, s.price)).toLocaleString("ko-KR")
+            : symNetRetPct(c, st.entry_price, s.price).toFixed(2);
           row += '<td class="step-cell filled ' + (state.metric === "target" ? "" : signCls(Number(String(cellVal).replace(/,/g, "")))) + '">' + cellVal + '</td>';
         } else row += '<td class="step-cell empty">-</td>';
       }
@@ -2085,11 +2105,12 @@
     shChg.textContent = s.price ? (chg.toFixed(2) + "%") : "-";
     shChg.className = "num " + signCls(chg);
 
+    var cSym = ((data.settings && data.settings.symbols) || []).filter(function (x) { return x.symbol === sym; })[0] || {};
     var filled = (s.steps || []).filter(function (x) { return x.status === "filled"; });
-    var cost = filled.reduce(function (a, b) { return a + (b.cost_usd || 0); }, 0);
+    var cost = filled.reduce(function (a, b) { return a + (b.cost_krw != null ? b.cost_krw : (b.cost_usd || 0)); }, 0);
     var qty = filled.reduce(function (a, b) { return a + (b.qty || 0); }, 0);
     var val = qty * (s.price || 0);
-    var pnl = val - cost;
+    var pnl = val - cost - Math.floor(val * symFeePct(cSym));   // 매도 수수료·거래세 차감한 실수령
     var ret = cost > 0 ? (pnl / cost * 100) : 0;
 
     document.getElementById("shSummary").innerHTML =
@@ -2114,19 +2135,20 @@
     var rows = [];
     if (state.shTab === "active") {
       rows = filled.map(function (st) {
-        var spnl = ((s.price || 0) - st.entry_price) * st.qty;
-        var sret = st.entry_price > 0 ? ((s.price - st.entry_price) / st.entry_price * 100) : 0;
+        var spnl = symNetPnl(cSym, st.entry_price, st.qty, s.price);
+        var sret = symNetRetPct(cSym, st.entry_price, s.price);
         return { step: st.step, date: (st.opened_at || "").slice(0, 10), qty: st.qty, price: st.entry_price, side: "BUY", pnl: spnl, ret: sret };
       });
     } else {
       var hist = (data.positions.history || []).filter(function (h) { return h.symbol === sym; });
       rows = hist.map(function (h) {
-        return { step: h.step, date: (h.at || "").slice(0, 10), qty: h.qty, price: h.price, side: h.side, pnl: h.realized_pnl_usd || 0, ret: 0 };
+        var rpnl = h.realized_pnl_krw != null ? h.realized_pnl_krw : (h.realized_pnl_usd != null ? h.realized_pnl_usd : (h.realized_pnl != null ? h.realized_pnl : 0));
+        return { step: h.step, date: (h.at || "").slice(0, 10), qty: h.qty, price: h.price, side: h.side, pnl: rpnl, ret: 0 };
       });
       if (!rows.length && filled.length) {
         rows = filled.map(function (st) {
-          var spnl = ((s.price || 0) - st.entry_price) * st.qty;
-          var sret = st.entry_price > 0 ? ((s.price - st.entry_price) / st.entry_price * 100) : 0;
+          var spnl = symNetPnl(cSym, st.entry_price, st.qty, s.price);
+          var sret = symNetRetPct(cSym, st.entry_price, s.price);
           return { step: st.step, date: (st.opened_at || "").slice(0, 10), qty: st.qty, price: st.entry_price, side: "BUY", pnl: spnl, ret: sret };
         });
       }
