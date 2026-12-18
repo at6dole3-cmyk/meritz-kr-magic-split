@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account_masked": "****6634",
-  "updated_at": "2026-12-18T07:15:53.000Z",
+  "updated_at": "2026-12-18T08:57:00.000Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -170,7 +170,7 @@
       "enabled": true,
       "max_step": 5,
       "sizing": "amount",
-      "first_amount_krw": 100000,
+      "first_amount_krw": 50000,
       "step_factor": 1,
       "drop_pct": 3,
       "target_pct": 3.5,
@@ -179,8 +179,31 @@
         "mode": "manual",
         "price": null
       },
-      "note": "PLUS K방산 — 최종합의 250만 cap(배정 50만·1차 10만×5차) · -3%/+3.5% · 1차 manual(15:00 점검 후 전환) · 전환 시 first_entry market → 1차 기준가 -3% 자동 재진입",
+      "note": "PLUS K방산 — 2026-12-18 3-AI 최종 합의(250만 cap·버핏식 가치 ETF 부분 편입): 배정 25만(1차 5만×5차)으로 축소 · -3%/+3.5% · 0주, first_entry manual 유지 · 1차는 15:00 점검 후 전환 판단",
       "stop_after_clear": false
+    },
+    {
+      "symbol": "307520",
+      "name": "TIGER 지주회사",
+      "market": "KOSPI",
+      "tick": "etf",
+      "auto": true,
+      "enabled": true,
+      "max_step": 5,
+      "sizing": "amount",
+      "first_amount_krw": 50000,
+      "step_factor": 1,
+      "drop_pct": 4,
+      "target_pct": 5,
+      "base_mode": "prev",
+      "first_entry": {
+        "mode": "price",
+        "price": 18300
+      },
+      "note": "TIGER 지주회사 — 2026-12-18 3-AI 최종 합의 버핏식 가치 ETF 부분 편입(250만 cap): 배정 25만(1차 5만×5차) · -4%/+5% · PBR 0.55·PER 3.33·거래대금 89.1억 · 1차 지정가 18,300원(-2.0%) · 체결 후 1차 기준가 -4% 자동 재진입",
+      "stop_after_clear": false,
+      "time_stop_sessions": null,
+      "hard_stop_pct": null
     }
   ],
   "cash_parking": {
