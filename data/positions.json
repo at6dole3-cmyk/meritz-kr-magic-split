@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T10:36:42+09:00",
+  "updated_at": "2026-12-22T10:38:03+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -17,8 +17,8 @@
   "parking_qty": 31,
   "totals": {
     "cost_krw": 3937660.0,
-    "value_krw": 3934444.0,
-    "pnl_krw": -3217.0,
+    "value_krw": 3934594.0,
+    "pnl_krw": -3067.0,
     "return_pct": -0.08,
     "realized_pnl_krw": 3789.0,
     "filled_count": 6.0,
@@ -153,7 +153,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-22T10:36:39+09:00",
+      "last_run_at": "2026-12-22T10:38:00+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -344,7 +344,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-22T10:36:39+09:00",
+      "last_run_at": "2026-12-22T10:38:00+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -715,7 +715,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-22T10:36:39+09:00",
+      "last_run_at": "2026-12-22T10:38:00+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -732,12 +732,12 @@
     "091170": {
       "symbol": "091170",
       "name": "KODEX 은행",
-      "price": 13630.0,
+      "price": 13640.0,
       "prev_close": 13535.0,
-      "change_pct": 0.7,
-      "ma20": 14059.55,
-      "rsi14": 38.33,
-      "atr_pct": 3.28,
+      "change_pct": 0.78,
+      "ma20": 14060.05,
+      "rsi14": 38.52,
+      "atr_pct": 3.27,
       "tick": 5.0,
       "first_base_price": 13305.0,
       "started": true,
@@ -749,7 +749,7 @@
           "qty": 15,
           "cost_krw": 199582.26,
           "target_price": 13775.0,
-          "net_pct": 2.44,
+          "net_pct": 2.51,
           "opened_at": "2026-12-18T15:14:35+09:00",
           "order_id": "255252",
           "source": "auto",
@@ -809,7 +809,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-22T10:36:39+09:00",
+      "last_run_at": "2026-12-22T10:38:00+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -903,7 +903,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-22T10:36:39+09:00",
+      "last_run_at": "2026-12-22T10:38:00+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -920,11 +920,11 @@
     "449450": {
       "symbol": "449450",
       "name": "PLUS K방산",
-      "price": 36900.0,
+      "price": 36850.0,
       "prev_close": 35165.0,
-      "change_pct": 4.93,
-      "ma20": 34276.0,
-      "rsi14": 58.01,
+      "change_pct": 4.79,
+      "ma20": 34273.5,
+      "rsi14": 57.85,
       "atr_pct": 4.49,
       "tick": 5.0,
       "first_base_price": null,
@@ -1075,7 +1075,7 @@
           "text": "449450 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-22T10:36:39+09:00",
+      "last_run_at": "2026-12-22T10:38:00+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1117,7 +1117,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-22T10:36:39+09:00",
+      "last_run_at": "2026-12-22T10:38:00+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1211,7 +1211,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-22T10:36:39+09:00",
+      "last_run_at": "2026-12-22T10:38:00+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1254,10 +1254,10 @@
       "name": "KB제33호스팩",
       "qty": 796,
       "avg_price": 1979.0,
-      "price": 1966.0,
-      "value_krw": 1564936.0,
-      "pnl_krw": -10348.0,
-      "return_pct": -0.66,
+      "price": 1964.0,
+      "value_krw": 1563344.0,
+      "pnl_krw": -11940.0,
+      "return_pct": -0.76,
       "kind": "주식일반"
     },
     {
@@ -1276,10 +1276,10 @@
       "name": "KODEX 은행",
       "qty": 15,
       "avg_price": 13305.0,
-      "price": 13630.0,
-      "value_krw": 204450.0,
-      "pnl_krw": 4875.0,
-      "return_pct": 2.44,
+      "price": 13645.0,
+      "value_krw": 204675.0,
+      "pnl_krw": 5100.0,
+      "return_pct": 2.56,
       "kind": "주식일반"
     },
     {
@@ -1331,9 +1331,9 @@
       "name": "KODEX 머니마켓액티브",
       "qty": 31,
       "avg_price": 102772.0,
-      "price": 102787.0,
-      "value_krw": 3186397.0,
-      "pnl_krw": 465.0,
+      "price": 102785.0,
+      "value_krw": 3186335.0,
+      "pnl_krw": 403.0,
       "return_pct": 0.01,
       "kind": "주식일반"
     }
