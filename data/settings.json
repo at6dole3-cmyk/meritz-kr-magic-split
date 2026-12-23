@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account_masked": "****6634",
-  "updated_at": "2026-12-18T12:25:00.000Z",
+  "updated_at": "2026-12-23T01:20:00.000Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -14,7 +14,7 @@
     "note": "위탁수수료 0% 이벤트 + 유관기관 제비용 0.00364%. 국내 ETF 는 증권거래세 0%."
   },
   "safety": {
-    "max_capital_krw": 2500000,
+    "max_capital_krw": 5000000,
     "simulated_cash_krw": 0,
     "max_orders_per_run": 10,
     "min_order_krw": 10000,
@@ -43,7 +43,7 @@
       "enabled": true,
       "max_step": 5,
       "sizing": "amount",
-      "first_amount_krw": 50000,
+      "first_amount_krw": 150000,
       "step_factor": 1,
       "drop_pct": 4,
       "target_pct": 4.5,
@@ -52,7 +52,7 @@
         "mode": "market",
         "price": null
       },
-      "note": "KODEX 200TR — 최종합의 250만 cap(배정 25만·1차 5만×5차) · -4%/+4.5% · 기존 1차 3주(29,060) · 2차 27,895 · 재진입 market(1차 기준가 -4%=27,895 자동)",
+      "note": "KODEX 200TR — 2026-12-23 1,000만 기준 4-AI 합의 B안(총 500만·배정 75만·1차 15만×5차) · -4%/+4.5% · 기존 1차 3주(29,060) · 2차 27,895 · 재진입 market(1차 기준가 -4%=27,895 자동)",
       "stop_after_clear": false
     },
     {
@@ -64,7 +64,7 @@
       "enabled": true,
       "max_step": 5,
       "sizing": "amount",
-      "first_amount_krw": 50000,
+      "first_amount_krw": 100000,
       "step_factor": 1,
       "drop_pct": 3,
       "target_pct": 3.5,
@@ -73,7 +73,7 @@
         "mode": "market",
         "price": null
       },
-      "note": "PLUS 고배당주 — 최종합의 250만 cap(배정 25만·1차 5만×5차) · -3%/+3.5% · 기존 1·2차 체결 · 3차 20,350 · 재진입 market(1차 기준가 -3%=21,015 자동)",
+      "note": "PLUS 고배당주 — 2026-12-23 1,000만 기준 4-AI 합의 B안(총 500만·배정 50만·1차 10만×5차) · -3%/+3.5% · 1차 4주(21,665) 보유·2차 12-23 익절(+2,994) · 2차 21,015 · 재진입 market(1차 기준가 -3%=21,015 자동)",
       "stop_after_clear": false
     },
     {
@@ -94,7 +94,7 @@
         "mode": "manual",
         "price": null
       },
-      "note": "원화 파킹 전용(1주 10만원대·연 ~3.8%) — 매직 250만 cap·전환 예약금 250만 보호, 유휴 원화 자동 매수, 매수 자금 부족 시 강제 매도"
+      "note": "원화 파킹 전용(1주 10만원대·연 ~3.8%) — 매직 500만 cap·전환 예약금 500만(추세 150만+로테이션 350만) 대기, 유휴 원화 자동 매수, 매수 자금 부족 시 강제 매도"
     },
     {
       "symbol": "305720",
@@ -105,7 +105,7 @@
       "enabled": true,
       "max_step": 5,
       "sizing": "amount",
-      "first_amount_krw": 100000,
+      "first_amount_krw": 150000,
       "step_factor": 1,
       "drop_pct": 7,
       "target_pct": 5,
@@ -114,7 +114,7 @@
         "mode": "market",
         "price": null
       },
-      "note": "최대한 살리기(상시 회전) — 최종합의 250만 cap(배정 50만·1차 10만×5차) · -7%/+5% · 기존 1차 22주(13,375) · 2차 12,435 · 재진입 market(1차 기준가 -7%=12,435 자동) · stop_after_clear 해제",
+      "note": "최대한 살리기(상시 회전) — 2026-12-23 1,000만 기준 4-AI 합의 B안(총 500만·배정 75만·1차 15만×5차) · -7%/+5% · 기존 1차 22주(13,375) · 2차 12,435 · 재진입 market(1차 기준가 -7%=12,435 자동) · stop_after_clear 해제",
       "stop_after_clear": false,
       "time_stop_sessions": null,
       "hard_stop_pct": null
@@ -128,7 +128,7 @@
       "enabled": true,
       "max_step": 5,
       "sizing": "amount",
-      "first_amount_krw": 100000,
+      "first_amount_krw": 200000,
       "step_factor": 1,
       "drop_pct": 3,
       "target_pct": 3.5,
@@ -137,7 +137,7 @@
         "mode": "market",
         "price": null
       },
-      "note": "KODEX 은행 — 최종합의 250만 cap(배정 50만·1차 10만×5차) · -3%/+3.5% · 기존 1차 15주(13,305) · 2차 12,905 · 재진입 market(1차 기준가 -3%=12,905 자동)",
+      "note": "KODEX 은행 — 2026-12-23 1,000만 기준 4-AI 합의 B안(총 500만·배정 100만·1차 20만×5차) · -3%/+3.5% · 1차 15주 12-23 익절(+7,035) · 재진입 market(60일선 게이트·1차 기준가 -3%=12,905)",
       "stop_after_clear": false
     },
     {
@@ -149,7 +149,7 @@
       "enabled": true,
       "max_step": 5,
       "sizing": "amount",
-      "first_amount_krw": 100000,
+      "first_amount_krw": 150000,
       "step_factor": 1,
       "drop_pct": 4,
       "target_pct": 3.5,
@@ -158,7 +158,7 @@
         "mode": "price",
         "price": 18320
       },
-      "note": "SOL 조선TOP3플러스 — 2026-12-18 20:00 4-AI 최종 합의: 배정 50만(1차 10만×5차) · −4%·+3.5%(3→4% 조정) · 1차 지정가 18,320(눌림만) · 전 차수 청산 뒤 리셋 → 설정 지정가 18,320 재대기",
+      "note": "SOL 조선TOP3플러스 — 2026-12-23 1,000만 기준 4-AI 합의 B안(총 500만·배정 75만·1차 15만×5차) · −4%·+3.5% · 1차 지정가 18,320(눌림만) · 전 차수 청산 뒤 리셋 → 설정 지정가 18,320 재대기",
       "stop_after_clear": false
     },
     {
@@ -170,7 +170,7 @@
       "enabled": true,
       "max_step": 5,
       "sizing": "amount",
-      "first_amount_krw": 50000,
+      "first_amount_krw": 100000,
       "step_factor": 1,
       "drop_pct": 4,
       "target_pct": 3.5,
@@ -179,7 +179,7 @@
         "mode": "manual",
         "price": null
       },
-      "note": "PLUS K방산 — 2026-12-18 20:00 4-AI 최종 합의: 배정 25만(1차 5만×5차) · −4%·+3.5%(3→4% 조정) · 0주, first_entry manual 유지 · 전 차수 청산 뒤 사이클 리셋(first_entry=manual 이므로 자동 재진입 없음)",
+      "note": "PLUS K방산 — 2026-12-23 1,000만 기준 4-AI 합의 B안(총 500만·배정 50만·1차 10만×5차) · −4%·+3.5% · 0주, first_entry manual 유지 · 전 차수 청산 뒤 사이클 리셋(first_entry=manual 이므로 자동 재진입 없음)",
       "stop_after_clear": false
     },
     {
@@ -191,7 +191,7 @@
       "enabled": true,
       "max_step": 5,
       "sizing": "amount",
-      "first_amount_krw": 50000,
+      "first_amount_krw": 150000,
       "step_factor": 1,
       "drop_pct": 4,
       "target_pct": 5,
@@ -200,7 +200,7 @@
         "mode": "price",
         "price": 18300
       },
-      "note": "TIGER 지주회사 — 2026-12-18 4-AI 최종 확인(250만 cap): 배정 25만(1차 5만×5차) · −4%·+5% · PBR 0.55·PER 3.33·거래대금 89.1억 · 1차 지정가 18,300원(−2.0%) · 전 차수 청산 뒤 리셋 → 설정 지정가 18,300 재대기",
+      "note": "TIGER 지주회사 — 2026-12-23 1,000만 기준 4-AI 합의 B안(총 500만·배정 75만·1차 15만×5차) · −4%·+5% · PBR 0.55·PER 3.33·거래대금 89.1억 · 1차 지정가 18,300원 · 전 차수 청산 뒤 리셋 → 설정 지정가 18,300 재대기",
       "stop_after_clear": false,
       "time_stop_sessions": null,
       "hard_stop_pct": null
