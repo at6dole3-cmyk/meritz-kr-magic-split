@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T10:45:56+09:00",
+  "updated_at": "2026-12-23T10:47:27+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -17,8 +17,8 @@
   "parking_qty": 34,
   "totals": {
     "cost_krw": 3962550.0,
-    "value_krw": 3952701.0,
-    "pnl_krw": -9849.0,
+    "value_krw": 3952576.0,
+    "pnl_krw": -9974.0,
     "return_pct": -0.25,
     "realized_pnl_krw": 13818.0,
     "filled_count": 4.0,
@@ -28,11 +28,11 @@
     "278530": {
       "symbol": "278530",
       "name": "KODEX 200TR",
-      "price": 29375.0,
+      "price": 29370.0,
       "prev_close": 29130.0,
-      "change_pct": 0.84,
-      "ma20": 29345.75,
-      "rsi14": 38.11,
+      "change_pct": 0.82,
+      "ma20": 29345.5,
+      "rsi14": 38.07,
       "atr_pct": 4.35,
       "tick": 5.0,
       "first_base_price": 29060.0,
@@ -45,7 +45,7 @@
           "qty": 3,
           "cost_krw": 87183.17,
           "target_price": 30370.0,
-          "net_pct": 1.08,
+          "net_pct": 1.06,
           "opened_at": "2026-12-14T09:22:53+09:00",
           "order_id": "67629",
           "source": "auto",
@@ -153,7 +153,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-23T10:45:51+09:00",
+      "last_run_at": "2026-12-23T10:47:23+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -344,7 +344,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-23T10:45:51+09:00",
+      "last_run_at": "2026-12-23T10:47:23+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -638,11 +638,11 @@
     "305720": {
       "symbol": "305720",
       "name": "KODEX 2차전지산업",
-      "price": 12835.0,
+      "price": 12830.0,
       "prev_close": 12890.0,
-      "change_pct": -0.43,
-      "ma20": 12799.75,
-      "rsi14": 49.56,
+      "change_pct": -0.47,
+      "ma20": 12799.5,
+      "rsi14": 49.5,
       "atr_pct": 4.46,
       "tick": 5.0,
       "first_base_price": 13375.0,
@@ -655,7 +655,7 @@
           "qty": 22,
           "cost_krw": 294260.71,
           "target_price": 14045.0,
-          "net_pct": -4.04,
+          "net_pct": -4.08,
           "opened_at": "2026-12-17T09:00:05+09:00",
           "order_id": "38216",
           "source": "auto",
@@ -715,7 +715,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-23T10:45:51+09:00",
+      "last_run_at": "2026-12-23T10:47:23+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -809,7 +809,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-23T10:45:51+09:00",
+      "last_run_at": "2026-12-23T10:47:23+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -826,11 +826,11 @@
     "466920": {
       "symbol": "466920",
       "name": "SOL 조선TOP3플러스",
-      "price": 19450.0,
+      "price": 19440.0,
       "prev_close": 19235.0,
-      "change_pct": 1.12,
-      "ma20": 18403.5,
-      "rsi14": 53.82,
+      "change_pct": 1.07,
+      "ma20": 18403.0,
+      "rsi14": 53.7,
       "atr_pct": 4.12,
       "tick": 5.0,
       "first_base_price": null,
@@ -903,7 +903,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-23T10:45:51+09:00",
+      "last_run_at": "2026-12-23T10:47:23+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -920,11 +920,11 @@
     "449450": {
       "symbol": "449450",
       "name": "PLUS K방산",
-      "price": 36460.0,
+      "price": 36430.0,
       "prev_close": 35985.0,
-      "change_pct": 1.32,
-      "ma20": 34530.75,
-      "rsi14": 44.96,
+      "change_pct": 1.24,
+      "ma20": 34529.25,
+      "rsi14": 44.8,
       "atr_pct": 4.24,
       "tick": 5.0,
       "first_base_price": null,
@@ -997,13 +997,6 @@
         }
       ],
       "alerts": [
-        {
-          "at": "2026-12-23T08:54:37+09:00",
-          "kind": "buy",
-          "step": 1,
-          "price": 35985,
-          "text": "449450 1차 매수 조건 도달 — 수동 모드(M) 알림"
-        },
         {
           "at": "2026-12-23T08:56:51+09:00",
           "kind": "buy",
@@ -1136,9 +1129,16 @@
           "step": 1,
           "price": 36460,
           "text": "449450 1차 매수 조건 도달 — 수동 모드(M) 알림"
+        },
+        {
+          "at": "2026-12-23T10:47:23+09:00",
+          "kind": "buy",
+          "step": 1,
+          "price": 36430,
+          "text": "449450 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-23T10:45:51+09:00",
+      "last_run_at": "2026-12-23T10:47:23+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1158,7 +1158,7 @@
       "price": 102805.0,
       "prev_close": 102785.0,
       "change_pct": 0.02,
-      "ma20": 102633.5,
+      "ma20": 102633.35,
       "rsi14": 100.0,
       "atr_pct": 0.02,
       "tick": 5.0,
@@ -1180,7 +1180,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-23T10:45:51+09:00",
+      "last_run_at": "2026-12-23T10:47:23+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1197,11 +1197,11 @@
     "307520": {
       "symbol": "307520",
       "name": "TIGER 지주회사",
-      "price": 19280.0,
+      "price": 19255.0,
       "prev_close": 19005.0,
-      "change_pct": 1.45,
-      "ma20": 19281.5,
-      "rsi14": 39.42,
+      "change_pct": 1.32,
+      "ma20": 19280.25,
+      "rsi14": 39.14,
       "atr_pct": 3.5,
       "tick": 5.0,
       "first_base_price": null,
@@ -1274,7 +1274,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-23T10:45:51+09:00",
+      "last_run_at": "2026-12-23T10:47:23+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1317,10 +1317,10 @@
       "name": "KB제33호스팩",
       "qty": 796,
       "avg_price": 1979.0,
-      "price": 1963.0,
-      "value_krw": 1562548.0,
-      "pnl_krw": -12736.0,
-      "return_pct": -0.81,
+      "price": 1957.0,
+      "value_krw": 1557772.0,
+      "pnl_krw": -17512.0,
+      "return_pct": -1.11,
       "kind": "주식일반"
     },
     {
@@ -1350,10 +1350,10 @@
       "name": "KODEX 200TR",
       "qty": 3,
       "avg_price": 28548.0,
-      "price": 29375.0,
-      "value_krw": 88125.0,
-      "pnl_krw": 2482.0,
-      "return_pct": 2.9,
+      "price": 29370.0,
+      "value_krw": 88110.0,
+      "pnl_krw": 2467.0,
+      "return_pct": 2.88,
       "kind": "주식일반"
     },
     {
