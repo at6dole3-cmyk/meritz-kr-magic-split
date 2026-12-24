@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T15:06:12+09:00",
+  "updated_at": "2026-12-24T15:07:28+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -17,8 +17,8 @@
   "parking_qty": 34,
   "totals": {
     "cost_krw": 4102310.0,
-    "value_krw": 4090394.0,
-    "pnl_krw": -11916.0,
+    "value_krw": 4090491.0,
+    "pnl_krw": -11819.0,
     "return_pct": -0.29,
     "realized_pnl_krw": 13818.0,
     "filled_count": 5.0,
@@ -153,7 +153,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-24T15:06:10+09:00",
+      "last_run_at": "2026-12-24T15:07:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -344,7 +344,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-24T15:06:10+09:00",
+      "last_run_at": "2026-12-24T15:07:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -638,12 +638,12 @@
     "305720": {
       "symbol": "305720",
       "name": "KODEX 2차전지산업",
-      "price": 12640.0,
+      "price": 12645.0,
       "prev_close": 12815.0,
-      "change_pct": -1.37,
-      "ma20": 12859.75,
-      "rsi14": 56.55,
-      "atr_pct": 4.22,
+      "change_pct": -1.33,
+      "ma20": 12860.0,
+      "rsi14": 56.63,
+      "atr_pct": 4.21,
       "tick": 5.0,
       "first_base_price": 13375.0,
       "started": true,
@@ -655,7 +655,7 @@
           "qty": 22,
           "cost_krw": 294260.71,
           "target_price": 14045.0,
-          "net_pct": -5.5,
+          "net_pct": -5.46,
           "opened_at": "2026-12-17T09:00:05+09:00",
           "order_id": "38216",
           "source": "auto",
@@ -668,7 +668,7 @@
           "qty": 11,
           "cost_krw": 139760.09,
           "target_price": 13345.0,
-          "net_pct": -0.52,
+          "net_pct": -0.48,
           "opened_at": "2026-12-24T13:33:46+09:00",
           "order_id": "197629",
           "source": "auto",
@@ -715,7 +715,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-24T15:06:10+09:00",
+      "last_run_at": "2026-12-24T15:07:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -732,11 +732,11 @@
     "091170": {
       "symbol": "091170",
       "name": "KODEX 은행",
-      "price": 13940.0,
+      "price": 13935.0,
       "prev_close": 13755.0,
-      "change_pct": 1.34,
-      "ma20": 14027.0,
-      "rsi14": 42.17,
+      "change_pct": 1.31,
+      "ma20": 14026.75,
+      "rsi14": 42.08,
       "atr_pct": 3.27,
       "tick": 5.0,
       "first_base_price": null,
@@ -809,7 +809,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-24T15:06:10+09:00",
+      "last_run_at": "2026-12-24T15:07:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -903,7 +903,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-24T15:06:10+09:00",
+      "last_run_at": "2026-12-24T15:07:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -920,9 +920,9 @@
     "449450": {
       "symbol": "449450",
       "name": "PLUS K방산",
-      "price": 36400.0,
+      "price": 36410.0,
       "prev_close": 36530.0,
-      "change_pct": -0.36,
+      "change_pct": -0.33,
       "ma20": 34846.75,
       "rsi14": 58.54,
       "atr_pct": 3.91,
@@ -1138,7 +1138,7 @@
           "text": "449450 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-24T15:06:10+09:00",
+      "last_run_at": "2026-12-24T15:07:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1155,10 +1155,10 @@
     "488770": {
       "symbol": "488770",
       "name": "KODEX 머니마켓액티브",
-      "price": 102842.0,
+      "price": 102840.0,
       "prev_close": 102805.0,
-      "change_pct": 0.04,
-      "ma20": 102651.95,
+      "change_pct": 0.03,
+      "ma20": 102651.85,
       "rsi14": 100.0,
       "atr_pct": 0.02,
       "tick": 5.0,
@@ -1180,7 +1180,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-24T15:06:10+09:00",
+      "last_run_at": "2026-12-24T15:07:25+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1274,7 +1274,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-24T15:06:10+09:00",
+      "last_run_at": "2026-12-24T15:07:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1361,10 +1361,10 @@
       "name": "KODEX 2차전지산업",
       "qty": 33,
       "avg_price": 13152.0,
-      "price": 12640.0,
-      "value_krw": 417120.0,
-      "pnl_krw": -16885.0,
-      "return_pct": -3.89,
+      "price": 12645.0,
+      "value_krw": 417285.0,
+      "pnl_krw": -16720.0,
+      "return_pct": -3.85,
       "kind": "주식일반"
     },
     {
@@ -1383,10 +1383,10 @@
       "name": "KODEX 머니마켓액티브",
       "qty": 34,
       "avg_price": 102774.0,
-      "price": 102842.0,
-      "value_krw": 3496628.0,
-      "pnl_krw": 2296.0,
-      "return_pct": 0.07,
+      "price": 102840.0,
+      "value_krw": 3496560.0,
+      "pnl_krw": 2228.0,
+      "return_pct": 0.06,
       "kind": "주식일반"
     }
   ],
