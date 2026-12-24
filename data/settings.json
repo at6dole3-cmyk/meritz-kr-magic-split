@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account_masked": "****6634",
-  "updated_at": "2026-12-23T01:20:00.000Z",
+  "updated_at": "2026-12-24T02:36:00.000Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -107,14 +107,14 @@
       "sizing": "amount",
       "first_amount_krw": 150000,
       "step_factor": 1,
-      "drop_pct": 7,
+      "drop_pct": 5,
       "target_pct": 5,
       "base_mode": "prev",
       "first_entry": {
         "mode": "market",
         "price": null
       },
-      "note": "최대한 살리기(상시 회전) — 2026-12-23 1,000만 기준 4-AI 합의 B안(총 500만·배정 75만·1차 15만×5차) · -7%/+5% · 기존 1차 22주(13,375) · 2차 12,435 · 재진입 market(1차 기준가 -7%=12,435 자동) · stop_after_clear 해제",
+      "note": "최대한 살리기(상시 회전) — 2026-12-23 1,000만 기준 4-AI 합의 B안(총 500만·배정 75만·1차 15만×5차) · 2026-12-24 4-AI 다수결: drop -7%→-5% (2차 12,705·3차 12,065·4차 11,460·5차 10,885·전량 평단 12,098) · +5% · 기존 1차 22주(13,375) · 재진입 market(1차 기준가 -5%=12,705 자동) · stop_after_clear 해제",
       "stop_after_clear": false,
       "time_stop_sessions": null,
       "hard_stop_pct": null
@@ -134,10 +134,10 @@
       "target_pct": 3.5,
       "base_mode": "prev",
       "first_entry": {
-        "mode": "market",
-        "price": null
+        "mode": "price",
+        "price": 13900
       },
-      "note": "KODEX 은행 — 2026-12-23 1,000만 기준 4-AI 합의 B안(총 500만·배정 100만·1차 20만×5차) · -3%/+3.5% · 1차 15주 12-23 익절(+7,035) · 재진입 market(60일선 게이트·1차 기준가 -3%=12,905)",
+      "note": "KODEX 은행 — 2026-12-23 1,000만 기준 4-AI 합의 B안(총 500만·배정 100만·1차 20만×5차) · -3%/+3.5% · 1차 15주 12-23 익절(+7,035) · 2026-12-24 4-AI 다수결: 60일선(시장가 재진입) 게이트를 우회해 price 13,900 지정가로 1차 시동(14주≈194,600) · 체결 후 2차는 체결가 -3% 자동",
       "stop_after_clear": false
     },
     {
@@ -198,9 +198,9 @@
       "base_mode": "prev",
       "first_entry": {
         "mode": "price",
-        "price": 18300
+        "price": 19400
       },
-      "note": "TIGER 지주회사 — 2026-12-23 1,000만 기준 4-AI 합의 B안(총 500만·배정 75만·1차 15만×5차) · −4%·+5% · PBR 0.55·PER 3.33·거래대금 89.1억 · 1차 지정가 18,300원 · 전 차수 청산 뒤 리셋 → 설정 지정가 18,300 재대기",
+      "note": "TIGER 지주회사 — 2026-12-23 1,000만 기준 4-AI 합의 B안(총 500만·배정 75만·1차 15만×5차) · −4%·+5% · PBR 0.55·PER 3.33 · 2026-12-24 4-AI 다수결: 1차 지정가 18,300→19,400(현재가 -1.0%, 7주≈135,800) · 전 차수 청산 뒤 리셋 → 설정 지정가 19,400 재대기",
       "stop_after_clear": false,
       "time_stop_sessions": null,
       "hard_stop_pct": null
