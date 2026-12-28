@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T12:15:36+09:00",
+  "updated_at": "2026-12-28T12:16:47+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -29,8 +29,8 @@
   "parking_qty": 34,
   "totals": {
     "cost_krw": 4432477.0,
-    "value_krw": 4426309.0,
-    "pnl_krw": -6168.0,
+    "value_krw": 4426077.0,
+    "pnl_krw": -6400.0,
     "return_pct": -0.14,
     "realized_pnl_krw": 13818.0,
     "filled_count": 7.0,
@@ -40,11 +40,11 @@
     "278530": {
       "symbol": "278530",
       "name": "KODEX 200TR",
-      "price": 29245.0,
+      "price": 29225.0,
       "prev_close": 29585.0,
-      "change_pct": -1.15,
-      "ma20": 29556.25,
-      "rsi14": 47.26,
+      "change_pct": -1.22,
+      "ma20": 29555.25,
+      "rsi14": 47.14,
       "atr_pct": 3.41,
       "tick": 5.0,
       "first_base_price": 29060.0,
@@ -57,7 +57,7 @@
           "qty": 3,
           "cost_krw": 87183.17,
           "target_price": 30370.0,
-          "net_pct": 0.63,
+          "net_pct": 0.56,
           "opened_at": "2026-12-14T09:22:53+09:00",
           "order_id": "67629",
           "source": "auto",
@@ -165,7 +165,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-28T12:15:34+09:00",
+      "last_run_at": "2026-12-28T12:16:45+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -356,7 +356,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-28T12:15:34+09:00",
+      "last_run_at": "2026-12-28T12:16:45+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -727,7 +727,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-28T12:15:34+09:00",
+      "last_run_at": "2026-12-28T12:16:45+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -821,7 +821,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-28T12:15:34+09:00",
+      "last_run_at": "2026-12-28T12:16:45+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -838,11 +838,11 @@
     "466920": {
       "symbol": "466920",
       "name": "SOL 조선TOP3플러스",
-      "price": 18940.0,
+      "price": 18945.0,
       "prev_close": 19320.0,
-      "change_pct": -1.97,
-      "ma20": 18657.25,
-      "rsi14": 63.46,
+      "change_pct": -1.94,
+      "ma20": 18657.5,
+      "rsi14": 63.56,
       "atr_pct": 3.7,
       "tick": 5.0,
       "first_base_price": null,
@@ -915,7 +915,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-28T12:15:34+09:00",
+      "last_run_at": "2026-12-28T12:16:45+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1150,7 +1150,7 @@
           "text": "449450 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-28T12:15:34+09:00",
+      "last_run_at": "2026-12-28T12:16:45+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1167,10 +1167,10 @@
     "488770": {
       "symbol": "488770",
       "name": "KODEX 머니마켓액티브",
-      "price": 102860.0,
+      "price": 102857.0,
       "prev_close": 102845.0,
       "change_pct": 0.01,
-      "ma20": 102670.5,
+      "ma20": 102670.35,
       "rsi14": 100.0,
       "atr_pct": 0.02,
       "tick": 5.0,
@@ -1184,7 +1184,7 @@
           "qty": 34,
           "cost_krw": 3494443.19,
           "target_price": 154175.0,
-          "net_pct": 0.08,
+          "net_pct": 0.07,
           "opened_at": "",
           "order_id": "",
           "source": "",
@@ -1192,7 +1192,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-28T12:15:34+09:00",
+      "last_run_at": "2026-12-28T12:16:45+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1209,11 +1209,11 @@
     "307520": {
       "symbol": "307520",
       "name": "TIGER 지주회사",
-      "price": 19335.0,
+      "price": 19325.0,
       "prev_close": 19510.0,
-      "change_pct": -0.9,
-      "ma20": 19436.25,
-      "rsi14": 42.99,
+      "change_pct": -0.95,
+      "ma20": 19435.75,
+      "rsi14": 42.88,
       "atr_pct": 2.7,
       "tick": 5.0,
       "first_base_price": 19365.0,
@@ -1226,7 +1226,7 @@
           "qty": 7,
           "cost_krw": 135559.93,
           "target_price": 20335.0,
-          "net_pct": -0.16,
+          "net_pct": -0.21,
           "opened_at": "2026-12-28T09:00:28+09:00",
           "order_id": "33480",
           "source": "auto",
@@ -1286,7 +1286,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-28T12:15:34+09:00",
+      "last_run_at": "2026-12-28T12:16:45+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1395,10 +1395,10 @@
       "name": "TIGER 지주회사",
       "qty": 7,
       "avg_price": 19365.0,
-      "price": 19315.0,
-      "value_krw": 135205.0,
-      "pnl_krw": -350.0,
-      "return_pct": -0.26,
+      "price": 19325.0,
+      "value_krw": 135275.0,
+      "pnl_krw": -280.0,
+      "return_pct": -0.21,
       "kind": "주식일반"
     },
     {
@@ -1417,9 +1417,9 @@
       "name": "KODEX 머니마켓액티브",
       "qty": 34,
       "avg_price": 102774.0,
-      "price": 102860.0,
-      "value_krw": 3497240.0,
-      "pnl_krw": 2908.0,
+      "price": 102857.0,
+      "value_krw": 3497138.0,
+      "pnl_krw": 2806.0,
       "return_pct": 0.08,
       "kind": "주식일반"
     }
