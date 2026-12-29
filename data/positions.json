@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T14:12:39+09:00",
+  "updated_at": "2026-12-29T14:13:55+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -17,9 +17,9 @@
   "parking_qty": 34,
   "totals": {
     "cost_krw": 4292717.0,
-    "value_krw": 4300681.0,
-    "pnl_krw": 7964.0,
-    "return_pct": 0.19,
+    "value_krw": 4300211.0,
+    "pnl_krw": 7494.0,
+    "return_pct": 0.17,
     "realized_pnl_krw": 20903.0,
     "filled_count": 6.0,
     "symbols": 8.0
@@ -153,7 +153,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-29T14:12:37+09:00",
+      "last_run_at": "2026-12-29T14:13:53+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -344,7 +344,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-29T14:12:37+09:00",
+      "last_run_at": "2026-12-29T14:13:53+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -638,11 +638,11 @@
     "305720": {
       "symbol": "305720",
       "name": "KODEX 2차전지산업",
-      "price": 13440.0,
+      "price": 13425.0,
       "prev_close": 12735.0,
-      "change_pct": 5.54,
-      "ma20": 12918.5,
-      "rsi14": 55.42,
+      "change_pct": 5.42,
+      "ma20": 12917.75,
+      "rsi14": 55.21,
       "atr_pct": 3.73,
       "tick": 5.0,
       "first_base_price": 13375.0,
@@ -655,7 +655,7 @@
           "qty": 22,
           "cost_krw": 294260.71,
           "target_price": 14045.0,
-          "net_pct": 0.48,
+          "net_pct": 0.37,
           "opened_at": "2026-12-17T09:00:05+09:00",
           "order_id": "38216",
           "source": "auto",
@@ -715,7 +715,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-29T14:12:37+09:00",
+      "last_run_at": "2026-12-29T14:13:53+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -732,11 +732,11 @@
     "091170": {
       "symbol": "091170",
       "name": "KODEX 은행",
-      "price": 13865.0,
+      "price": 13855.0,
       "prev_close": 13805.0,
-      "change_pct": 0.43,
-      "ma20": 13949.3,
-      "rsi14": 34.8,
+      "change_pct": 0.36,
+      "ma20": 13948.8,
+      "rsi14": 34.59,
       "atr_pct": 2.97,
       "tick": 5.0,
       "first_base_price": 13900.0,
@@ -749,7 +749,7 @@
           "qty": 14,
           "cost_krw": 194607.08,
           "target_price": 14390.0,
-          "net_pct": -0.26,
+          "net_pct": -0.33,
           "opened_at": "2026-12-28T12:05:11+09:00",
           "order_id": "155695",
           "source": "auto",
@@ -809,7 +809,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-29T14:12:37+09:00",
+      "last_run_at": "2026-12-29T14:13:53+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -826,11 +826,11 @@
     "466920": {
       "symbol": "466920",
       "name": "SOL 조선TOP3플러스",
-      "price": 19450.0,
+      "price": 19435.0,
       "prev_close": 18760.0,
-      "change_pct": 3.68,
-      "ma20": 18743.5,
-      "rsi14": 60.82,
+      "change_pct": 3.6,
+      "ma20": 18742.75,
+      "rsi14": 60.65,
       "atr_pct": 3.58,
       "tick": 5.0,
       "first_base_price": null,
@@ -903,7 +903,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-29T14:12:37+09:00",
+      "last_run_at": "2026-12-29T14:13:53+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -920,11 +920,11 @@
     "449450": {
       "symbol": "449450",
       "name": "PLUS K방산",
-      "price": 38320.0,
+      "price": 38360.0,
       "prev_close": 36130.0,
-      "change_pct": 6.06,
-      "ma20": 35274.25,
-      "rsi14": 66.51,
+      "change_pct": 6.17,
+      "ma20": 35276.25,
+      "rsi14": 66.65,
       "atr_pct": 3.87,
       "tick": 5.0,
       "first_base_price": null,
@@ -1138,7 +1138,7 @@
           "text": "449450 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-29T14:12:37+09:00",
+      "last_run_at": "2026-12-29T14:13:53+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1180,7 +1180,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-29T14:12:37+09:00",
+      "last_run_at": "2026-12-29T14:13:53+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1274,7 +1274,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-29T14:12:37+09:00",
+      "last_run_at": "2026-12-29T14:13:53+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1339,10 +1339,10 @@
       "name": "KODEX 은행",
       "qty": 14,
       "avg_price": 13900.0,
-      "price": 13865.0,
-      "value_krw": 194110.0,
-      "pnl_krw": -490.0,
-      "return_pct": -0.25,
+      "price": 13855.0,
+      "value_krw": 193970.0,
+      "pnl_krw": -630.0,
+      "return_pct": -0.32,
       "kind": "주식일반"
     },
     {
@@ -1372,10 +1372,10 @@
       "name": "KODEX 2차전지산업",
       "qty": 22,
       "avg_price": 13152.0,
-      "price": 13440.0,
-      "value_krw": 295680.0,
-      "pnl_krw": 6343.0,
-      "return_pct": 2.19,
+      "price": 13425.0,
+      "value_krw": 295350.0,
+      "pnl_krw": 6013.0,
+      "return_pct": 2.08,
       "kind": "주식일반"
     },
     {
@@ -1383,10 +1383,10 @@
       "name": "TIGER 지주회사",
       "qty": 7,
       "avg_price": 19365.0,
-      "price": 19595.0,
-      "value_krw": 137165.0,
-      "pnl_krw": 1610.0,
-      "return_pct": 1.19,
+      "price": 19590.0,
+      "value_krw": 137130.0,
+      "pnl_krw": 1575.0,
+      "return_pct": 1.16,
       "kind": "주식일반"
     },
     {
@@ -1405,10 +1405,10 @@
       "name": "KODEX 머니마켓액티브",
       "qty": 34,
       "avg_price": 102774.0,
-      "price": 102875.0,
-      "value_krw": 3497750.0,
-      "pnl_krw": 3418.0,
-      "return_pct": 0.1,
+      "price": 102872.0,
+      "value_krw": 3497648.0,
+      "pnl_krw": 3316.0,
+      "return_pct": 0.09,
       "kind": "주식일반"
     }
   ],
