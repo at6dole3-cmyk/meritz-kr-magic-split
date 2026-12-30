@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T08:58:45+09:00",
+  "updated_at": "2026-12-30T09:00:17+09:00",
   "account_masked": "****6634",
   "mode": {
     "env": "REAL",
@@ -17,9 +17,9 @@
   "parking_qty": 34,
   "totals": {
     "cost_krw": 4292717.0,
-    "value_krw": 4304328.0,
-    "pnl_krw": 11611.0,
-    "return_pct": 0.27,
+    "value_krw": 4302648.0,
+    "pnl_krw": 9931.0,
+    "return_pct": 0.23,
     "realized_pnl_krw": 20903.0,
     "filled_count": 6.0,
     "symbols": 8.0
@@ -153,7 +153,7 @@
           "text": "278530 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-30T08:58:42+09:00",
+      "last_run_at": "2026-12-30T09:00:15+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -344,7 +344,7 @@
           "text": "161510 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-30T08:58:42+09:00",
+      "last_run_at": "2026-12-30T09:00:15+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -715,7 +715,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-30T08:58:42+09:00",
+      "last_run_at": "2026-12-30T09:00:15+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -732,12 +732,12 @@
     "091170": {
       "symbol": "091170",
       "name": "KODEX 은행",
-      "price": 13970.0,
+      "price": 13850.0,
       "prev_close": 13970.0,
-      "change_pct": 0.0,
-      "ma20": 13935.45,
-      "rsi14": 34.72,
-      "atr_pct": 2.83,
+      "change_pct": -0.86,
+      "ma20": 13929.45,
+      "rsi14": 33.46,
+      "atr_pct": 2.92,
       "tick": 5.0,
       "first_base_price": 13900.0,
       "started": true,
@@ -749,7 +749,7 @@
           "qty": 14,
           "cost_krw": 194607.08,
           "target_price": 14390.0,
-          "net_pct": 0.5,
+          "net_pct": -0.37,
           "opened_at": "2026-12-28T12:05:11+09:00",
           "order_id": "155695",
           "source": "auto",
@@ -809,7 +809,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-30T08:58:42+09:00",
+      "last_run_at": "2026-12-30T09:00:15+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -903,7 +903,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-30T08:58:42+09:00",
+      "last_run_at": "2026-12-30T09:00:15+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1138,7 +1138,7 @@
           "text": "449450 1차 매수 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-30T08:58:42+09:00",
+      "last_run_at": "2026-12-30T09:00:15+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1180,7 +1180,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-30T08:58:42+09:00",
+      "last_run_at": "2026-12-30T09:00:15+09:00",
       "auto": false,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1274,7 +1274,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-30T08:58:42+09:00",
+      "last_run_at": "2026-12-30T09:00:15+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -1317,10 +1317,10 @@
       "name": "KB제33호스팩",
       "qty": 796,
       "avg_price": 1979.0,
-      "price": 1982.0,
-      "value_krw": 1577672.0,
-      "pnl_krw": 2388.0,
-      "return_pct": 0.15,
+      "price": 1962.0,
+      "value_krw": 1561752.0,
+      "pnl_krw": -13532.0,
+      "return_pct": -0.86,
       "kind": "주식일반"
     },
     {
@@ -1328,10 +1328,10 @@
       "name": "미래에셋비전스팩8호",
       "qty": 504,
       "avg_price": 1978.0,
-      "price": 1980.0,
-      "value_krw": 997920.0,
-      "pnl_krw": 1008.0,
-      "return_pct": 0.1,
+      "price": 1964.0,
+      "value_krw": 989856.0,
+      "pnl_krw": -7056.0,
+      "return_pct": -0.71,
       "kind": "주식일반"
     },
     {
@@ -1339,10 +1339,10 @@
       "name": "KODEX 은행",
       "qty": 14,
       "avg_price": 13900.0,
-      "price": 13970.0,
-      "value_krw": 195580.0,
-      "pnl_krw": 980.0,
-      "return_pct": 0.5,
+      "price": 13850.0,
+      "value_krw": 193900.0,
+      "pnl_krw": -700.0,
+      "return_pct": -0.36,
       "kind": "주식일반"
     },
     {
