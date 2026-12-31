@@ -1,17 +1,17 @@
 {
   "version": 1,
   "account_masked": "****6634",
-  "updated_at": "2026-12-24T02:36:00.000Z",
+  "updated_at": "2026-12-31T14:56:30.000Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
   },
   "fees": {
-    "buy_pct": 0.00364,
-    "sell_pct": 0.00364,
+    "buy_pct": 0.005,
+    "sell_pct": 0.005,
     "tax_pct": 0,
     "extra_sell_pct": 0,
-    "note": "위탁수수료 0% 이벤트 + 유관기관 제비용 0.00364%. 국내 ETF 는 증권거래세 0%."
+    "note": "2027-01-01 프라임 플랜(전월 말 잔고 1억~10억 구간) 국내주식 수수료 0.005%(유관기관 제비용 포함). 국내 ETF 는 증권거래세 0%."
   },
   "safety": {
     "max_capital_krw": 5000000,
